@@ -38,14 +38,14 @@ SOURCE_LABELS = {
     "threads": "Threads",
 }
 ALLOWED_STORY_SOURCES = set(SOURCE_LABELS.keys())
-MIN_SCORE = float(os.environ.get("FEED_MIN_SCORE", "0.2"))
+MIN_SCORE = float(os.environ.get("FEED_MIN_SCORE", "0.18"))
 
 
 def normalize_title(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", (text or "").lower()).strip()
 
 
-def run_engine(topic: str, plan: dict) -> dict:
+def run_engine(entry: dict) -> dict:
     if not ENGINE_PATH.is_file():
         raise SystemExit(f"ERROR: last30days.py not found at {ENGINE_PATH}")
 
@@ -53,28 +53,31 @@ def run_engine(topic: str, plan: dict) -> dict:
     env["LAST30DAYS_NO_STAR_PROMPT"] = "1"
     env.setdefault("FROM_BROWSER", "off")
 
-    # Filter out any plan sources that are empty/unconfigured only when needed;
-    # last30days gracefully skips unavailable optional sources on its own.
     cmd = [
         sys.executable,
         str(ENGINE_PATH),
-        topic,
+        entry["topic"],
         "--emit=json",
         "--save-dir=",
-        "--plan",
-        "-",
     ]
+    days = entry.get("days")
+    if isinstance(days, int) and days > 0:
+        cmd.append(f"--days={days}")
+    for arg in entry.get("extra_args") or []:
+        cmd.append(str(arg))
+    cmd.extend(["--plan", "-"])
+
     proc = subprocess.run(
         cmd,
-        input=json.dumps(plan),
+        input=json.dumps(entry["plan"]),
         text=True,
         capture_output=True,
         env=env,
-        timeout=300,
+        timeout=240,
     )
     if proc.returncode != 0:
         sys.stderr.write(proc.stderr)
-        raise SystemExit(f"ERROR: last30days exited {proc.returncode} for topic {topic!r}")
+        raise SystemExit(f"ERROR: last30days exited {proc.returncode} for topic {entry['topic']!r}")
 
     return json.loads(proc.stdout)
 
@@ -122,7 +125,10 @@ def format_engagement(source: str, engagement: dict | None) -> str:
     return " · ".join(parts)
 
 
-def build_topic_feed(slug: str, label: str, raw: dict) -> dict:
+def build_topic_feed(entry: dict, raw: dict) -> dict:
+    slug = entry["slug"]
+    label = entry["label"]
+    sort_mode = (entry.get("sort") or "fresh").lower()
     results = raw.get("results") or []
     clusters = raw.get("clusters") or []
 
@@ -179,16 +185,21 @@ def build_topic_feed(slug: str, label: str, raw: dict) -> dict:
             }
         )
 
-    # Sort primarily by score, then newest published date
-    stories.sort(key=lambda s: (s["score"], s["date"]), reverse=True)
-    # Keep top 12 quality-filtered stories and top 5 markets per topic
+    if sort_mode == "fresh":
+        # Prioritize newer items so each morning feels genuinely updated,
+        # breaking same-day ties by relevance/engagement score.
+        stories.sort(key=lambda s: (s["date"], s["score"]), reverse=True)
+    else:
+        stories.sort(key=lambda s: (s["score"], s["date"]), reverse=True)
+
     active_sources = sorted({s["source"] for s in stories})
     return {
         "slug": slug,
         "label": label,
         "topic": raw.get("query") or label,
+        "sort": sort_mode,
         "generated_at": raw.get("generated_at") or datetime.now(timezone.utc).isoformat(),
-        "window_days": raw.get("window_days") or 30,
+        "window_days": entry.get("days") or raw.get("window_days") or 30,
         "active_sources": active_sources,
         "source_status": raw.get("source_status") or {},
         "stories": stories[:12],
@@ -439,31 +450,40 @@ def main() -> None:
     if not isinstance(topics_cfg, list) or not topics_cfg:
         raise SystemExit("ERROR: topics.json must be a non-empty list")
 
+    only_raw = os.environ.get("ONLY_SLUGS", "").strip()
+    only_slugs = {s.strip().lower() for s in only_raw.split(",") if s.strip()} if only_raw else None
+
     FEEDS_DIR.mkdir(parents=True, exist_ok=True)
     built_topics: list[dict] = []
 
     for entry in topics_cfg:
         slug = entry["slug"]
         label = entry["label"]
-        print(f"Researching [{label}] ({entry['topic']})...")
+        feed_file = FEEDS_DIR / f"{slug}.json"
+        if only_slugs and slug.lower() not in only_slugs and feed_file.exists():
+            built_topics.append(json.loads(feed_file.read_text(encoding="utf-8")))
+            continue
+
+        print(f"Researching [{label}] ({entry['topic']}, days={entry.get('days', 30)}, sort={entry.get('sort', 'fresh')})...")
         try:
-            raw = run_engine(entry["topic"], entry["plan"])
-            feed = build_topic_feed(slug, label, raw)
+            raw = run_engine(entry)
+            feed = build_topic_feed(entry, raw)
         except Exception as exc:
             print(f"WARN: topic '{slug}' failed: {exc}", file=sys.stderr)
             feed = {
                 "slug": slug,
                 "label": label,
                 "topic": entry["topic"],
+                "sort": entry.get("sort", "fresh"),
                 "generated_at": datetime.now(timezone.utc).isoformat(),
-                "window_days": 30,
+                "window_days": entry.get("days", 30),
                 "active_sources": [],
                 "source_status": {"error": str(exc)},
                 "stories": [],
                 "markets": [],
             }
         built_topics.append(feed)
-        (FEEDS_DIR / f"{slug}.json").write_text(
+        feed_file.write_text(
             json.dumps(feed, indent=2, ensure_ascii=False),
             encoding="utf-8",
         )
@@ -476,6 +496,7 @@ def main() -> None:
     combined = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "default_slug": built_topics[0]["slug"],
+        "available_slugs": [t["slug"] for t in built_topics],
         "topics": built_topics,
     }
     (SITE_DIR / "all-news.json").write_text(

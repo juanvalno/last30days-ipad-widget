@@ -3,6 +3,8 @@
     "slug": "ai",
     "label": "AI",
     "topic": "AI news models agents",
+    "days": 7,
+    "sort": "fresh",
     "plan": {
       "intent": "breaking_news",
       "freshness_mode": "strict_recent",
@@ -14,24 +16,128 @@
       "subqueries": [
         {
           "label": "primary",
-          "search_query": "AI LLM model release",
-          "ranking_query": "What major AI model releases, breakthroughs, and announcements happened in the last 30 days?",
+          "search_query": "AI LLM model news",
+          "ranking_query": "What major AI breakthroughs, products, and industry news happened recently?",
           "sources": ["hackernews", "polymarket", "github", "youtube", "digg", "techmeme", "arxiv", "news_rss", "reddit"],
           "weight": 1.0
         },
         {
-          "label": "agents",
-          "search_query": "AI coding agent Claude Codex Gemini",
-          "ranking_query": "What are the biggest AI coding agent launches, updates, and discussions in the last 30 days?",
-          "sources": ["hackernews", "github", "youtube", "digg", "techmeme", "polymarket"],
+          "label": "frontier_labs",
+          "search_query": "OpenAI Anthropic Google DeepMind Meta AI",
+          "ranking_query": "What major announcements involved OpenAI, Anthropic, Google DeepMind, or Meta AI recently?",
+          "sources": ["hackernews", "youtube", "digg", "techmeme", "news_rss", "polymarket"],
           "weight": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "slug": "models",
+    "label": "Models",
+    "topic": "new AI model release GPT Claude Gemini Llama DeepSeek",
+    "days": 14,
+    "sort": "fresh",
+    "plan": {
+      "intent": "breaking_news",
+      "freshness_mode": "strict_recent",
+      "cluster_mode": "story",
+      "polymarket_hints": {
+        "kind": "other",
+        "aliases": ["GPT", "Claude", "Gemini", "DeepSeek", "Llama"]
+      },
+      "subqueries": [
+        {
+          "label": "launches",
+          "search_query": "new AI model release benchmark weights",
+          "ranking_query": "What new AI models (LLMs, image, audio, video, reasoning) launched recently?",
+          "sources": ["hackernews", "techmeme", "youtube", "digg", "arxiv", "github", "news_rss"],
+          "weight": 1.0
         },
         {
-          "label": "frontier_labs",
-          "search_query": "OpenAI Anthropic Google DeepMind",
-          "ranking_query": "What major news involved OpenAI, Anthropic, Google DeepMind, or Meta AI in the last 30 days?",
-          "sources": ["hackernews", "youtube", "digg", "techmeme", "news_rss", "polymarket"],
-          "weight": 0.8
+          "label": "open_weights",
+          "search_query": "Llama DeepSeek Qwen Mistral open weight model",
+          "ranking_query": "What new open-weight or local AI models were released recently?",
+          "sources": ["hackernews", "github", "youtube", "arxiv", "techmeme"],
+          "weight": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "slug": "agents",
+    "label": "Agents",
+    "topic": "AI coding agents Claude Code Codex Cursor MCP",
+    "days": 14,
+    "sort": "fresh",
+    "plan": {
+      "intent": "breaking_news",
+      "freshness_mode": "strict_recent",
+      "cluster_mode": "story",
+      "subqueries": [
+        {
+          "label": "primary",
+          "search_query": "AI coding agent Claude Code Codex Cursor MCP",
+          "ranking_query": "What new AI coding agent features, tools, skills, or MCP updates shipped recently?",
+          "sources": ["hackernews", "github", "youtube", "digg", "techmeme", "news_rss"],
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "slug": "stocks",
+    "label": "Stocks",
+    "topic": "stock market S&P 500 NVDA AAPL MSFT Fed earnings",
+    "days": 7,
+    "sort": "fresh",
+    "extra_args": ["--ticker=NVDA:Nvidia,AAPL:Apple,MSFT:Microsoft,GOOGL:Alphabet"],
+    "plan": {
+      "intent": "breaking_news",
+      "freshness_mode": "strict_recent",
+      "cluster_mode": "story",
+      "polymarket_hints": {
+        "kind": "other",
+        "aliases": ["Federal Reserve", "S&P 500", "Nvidia", "interest rates", "Nasdaq"]
+      },
+      "subqueries": [
+        {
+          "label": "market",
+          "search_query": "stock market S&P 500 Nasdaq Fed interest rates",
+          "ranking_query": "What moved the US stock market, Fed rate expectations, and major indices recently?",
+          "sources": ["news_rss", "polymarket", "youtube", "digg", "hackernews"],
+          "weight": 1.0
+        },
+        {
+          "label": "bigtech",
+          "search_query": "Nvidia Apple Microsoft Google stock earnings",
+          "ranking_query": "What recent stock, earnings, or guidance news involved Nvidia, Apple, Microsoft, or Google?",
+          "sources": ["news_rss", "polymarket", "youtube", "digg", "techmeme"],
+          "weight": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "slug": "crypto",
+    "label": "Crypto",
+    "topic": "Bitcoin Ethereum Solana crypto market news",
+    "days": 7,
+    "sort": "fresh",
+    "plan": {
+      "intent": "breaking_news",
+      "freshness_mode": "strict_recent",
+      "cluster_mode": "story",
+      "polymarket_hints": {
+        "kind": "other",
+        "aliases": ["Bitcoin", "Ethereum", "Solana", "BTC", "crypto"]
+      },
+      "subqueries": [
+        {
+          "label": "primary",
+          "search_query": "Bitcoin Ethereum Solana crypto market news",
+          "ranking_query": "What major crypto price moves, ETF flows, regulation, or protocol news happened recently?",
+          "sources": ["news_rss", "polymarket", "youtube", "digg", "hackernews"],
+          "weight": 1.0
         }
       ]
     }
@@ -40,6 +146,8 @@
     "slug": "tech",
     "label": "Tech",
     "topic": "software engineering startups tech news",
+    "days": 7,
+    "sort": "hot",
     "plan": {
       "intent": "breaking_news",
       "freshness_mode": "strict_recent",
@@ -48,14 +156,14 @@
         {
           "label": "primary",
           "search_query": "software engineering developer tools release",
-          "ranking_query": "What notable developer tools, frameworks, and tech industry news happened in the last 30 days?",
+          "ranking_query": "What notable developer tools, frameworks, and tech industry news happened recently?",
           "sources": ["hackernews", "github", "youtube", "digg", "techmeme", "news_rss", "reddit"],
           "weight": 1.0
         },
         {
           "label": "startups",
           "search_query": "tech startup acquisition funding product",
-          "ranking_query": "What major tech startup or product news trended in the last 30 days?",
+          "ranking_query": "What major tech startup or product news trended recently?",
           "sources": ["hackernews", "digg", "techmeme", "news_rss", "polymarket"],
           "weight": 0.7
         }
@@ -65,7 +173,9 @@
   {
     "slug": "indonesia",
     "label": "Indonesia",
-    "topic": "Indonesia news politics economy",
+    "topic": "Indonesia news politics economy IHSG rupiah",
+    "days": 14,
+    "sort": "fresh",
     "plan": {
       "intent": "breaking_news",
       "freshness_mode": "strict_recent",
@@ -78,8 +188,36 @@
         {
           "label": "primary",
           "search_query": "Indonesia news politics economy",
-          "ranking_query": "What major political, economic, or national news happened in Indonesia in the last 30 days?",
+          "ranking_query": "What major political, economic, or national news happened in Indonesia recently?",
           "sources": ["news_rss", "digg", "youtube", "hackernews", "polymarket", "reddit"],
+          "weight": 1.0
+        },
+        {
+          "label": "markets_id",
+          "search_query": "Indonesia IHSG rupiah Bank Indonesia saham",
+          "ranking_query": "What happened with Indonesian stocks (IHSG), the rupiah, and Bank Indonesia recently?",
+          "sources": ["news_rss", "youtube"],
+          "weight": 0.8
+        }
+      ]
+    }
+  },
+  {
+    "slug": "design",
+    "label": "Design",
+    "topic": "UI UX design Figma Tailwind web design trends",
+    "days": 30,
+    "sort": "hot",
+    "plan": {
+      "intent": "breaking_news",
+      "freshness_mode": "balanced_recent",
+      "cluster_mode": "story",
+      "subqueries": [
+        {
+          "label": "primary",
+          "search_query": "UI UX design Figma Tailwind CSS release",
+          "ranking_query": "What notable UI/UX design tools, Figma updates, Tailwind CSS releases, or web design discussions trended?",
+          "sources": ["hackernews", "github", "youtube", "digg", "techmeme"],
           "weight": 1.0
         }
       ]

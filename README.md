@@ -1,47 +1,42 @@
 # last30days Multi-Topic News - iPad Widget
 
-Runs **`mvanhorn/last30days-skill`** automatically on **GitHub Actions every day at 06:00 WIB (23:00 UTC)** for **any topics you put in `topics.json`** (with **AI first** by default).
+Auto-refreshing news feeds powered by **`mvanhorn/last30days-skill`** across free sources (`YouTube`, `Digg`, `Techmeme`, `arXiv`, `News RSS`, `Hacker News`, `GitHub`, `Polymarket`, and `Reddit` when unblocked).
 
-Publishes:
-- `site/index.html` - iPad web app with topic tabs (**AI** first, plus **Tech**, **Indonesia**, or anything else you add)
-- `site/all-news.json` - combined feed for the web app
-- `site/feeds/<slug>.json` - individual JSON feed per topic for **Scriptable iPad Home Screen widgets**
-- `site/ai-news.json` - default AI feed alias
+## Available Widget Parameters (8 Topics)
+Set the **Parameter** field on any Scriptable iPad widget:
 
-Works even when your Windows PC is off. Zero API keys required (Hacker News, Polymarket, GitHub, and keyless fallbacks run free).
+| Parameter | Feed | Window | Sort | Focus |
+| --- | --- | --- | --- | --- |
+| *(blank)* or `ai` | **AI News** | 7d | Fresh | Frontier labs, major AI announcements |
+| `models` | **Models News** | 14d | Fresh | New model launches (GPT, Claude, Gemini, Llama, DeepSeek, Qwen) |
+| `agents` | **Agents News** | 14d | Fresh | Coding agents, Claude Code, Codex, Cursor, MCP |
+| `stocks` | **Stocks News** | 7d | Fresh | S&P 500, Nasdaq, Fed, NVDA/AAPL/MSFT/GOOGL |
+| `crypto` | **Crypto News** | 7d | Fresh | Bitcoin, Ethereum, Solana, ETF & market news |
+| `tech` | **Tech News** | 7d | Hot | Software engineering, dev tools, startups |
+| `indonesia` | **Indonesia News** | 14d | Fresh | National news, politics, economy, IHSG/rupiah |
+| `design` | **Design News** | 30d | Hot | UI/UX, Figma, Tailwind CSS, web design |
 
-## Add or change any topic
-Edit **`topics.json`** - keep `ai` first so it stays your main focus, and add as many topics as you want (gaming, crypto, design, football, finance, Indonesia, etc.). Each topic automatically gets:
-- Its own tab in the iPad web app
-- Its own `feeds/<slug>.json` URL for a dedicated iPad widget
+## Live Feed URLs (raw GitHub - no billing or Pages required)
+- `https://raw.githubusercontent.com/juanvalno/last30days-ipad-widget/gh-pages/feeds/<slug>.json`
+- Combined feed: `https://raw.githubusercontent.com/juanvalno/last30days-ipad-widget/gh-pages/all-news.json`
 
-## Setup (3 minutes)
+## Scriptable Setup on iPad (free)
+1. Install **Scriptable** from the App Store (100% free).
+2. Copy script from: `https://raw.githubusercontent.com/juanvalno/last30days-ipad-widget/main/ipad/last30days-ai-widget.js`
+3. Paste into a new script in Scriptable.
+4. Long-press your iPad Home Screen -> **+** -> **Scriptable** -> **Medium** or **Large** -> select the script -> set **Parameter** (blank for `ai`, or any slug above).
 
-### 1. Push this folder to GitHub
-Create a **public** repo named `last30days-ipad-widget`, then run:
+## Customize Any Topic
+Edit **`topics.json`**:
+- `slug`: short Parameter name for Scriptable
+- `label`: title displayed on the widget
+- `topic`: search topic passed to `last30days`
+- `days`: lookback window (e.g. `7` for daily-changing news, `14` or `30` for broader coverage)
+- `sort`: `"fresh"` (newest first) or `"hot"` (top engagement first)
+- `extra_args`: optional `last30days` CLI flags (e.g. `["--ticker=NVDA:Nvidia"]`)
 
+## Publish Locally (Windows)
 ```powershell
-cd C:\Users\lenov\.gemini\antigravity\scratch\last30days-ipad-widget
-git init
-git add .
-git commit -m "Initial multi-topic last30days iPad widget"
-git branch -M main
-git remote add origin https://github.com/juanvalno/last30days-ipad-widget.git
-git push -u origin main
+powershell -ExecutionPolicy Bypass -File scripts\publish_local.ps1
 ```
-
-### 2. Turn on GitHub Pages
-**Settings** -> **Pages** -> **Source: GitHub Actions**.
-
-### 3. Run it once now
-**Actions** -> **Daily AI News (last30days)** -> **Run workflow**.
-
-### 4. Add widgets to your iPad Home Screen (Scriptable)
-1. Install free **Scriptable** from the App Store.
-2. Paste `ipad/last30days-ai-widget.js` (`BASE_URL` is already set to `https://juanvalno.github.io/last30days-ipad-widget`).
-3. Add a **Scriptable** widget (Medium or Large) to your Home Screen:
-   - Leave **Parameter** blank -> shows **AI** (your #1 focus)
-   - Add a second widget with **Parameter** set to `tech` or `indonesia` (or any slug from `topics.json`) -> shows that topic!
-
-### Optional: Add more sources later
-Add `SCRAPECREATORS_API_KEY` or `X_BEARER_TOKEN` in **Settings -> Secrets and variables -> Actions** and uncomment them in `.github/workflows/daily-ai-news.yml`.
+*(To refresh only specific topics quickly: `$env:ONLY_SLUGS="models,stocks"; powershell -ExecutionPolicy Bypass -File scripts\publish_local.ps1`)*

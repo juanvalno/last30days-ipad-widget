@@ -5,8 +5,9 @@
 // Live raw GitHub URL (works immediately with zero GitHub Pages/Actions needed):
 const BASE_URL = "https://raw.githubusercontent.com/juanvalno/last30days-ipad-widget/gh-pages";
 
-// Leave the iPad widget Parameter BLANK for AI (default),
-// or set Parameter to any slug from topics.json (e.g. "tech" or "indonesia").
+// Set widget Parameter on iPad (leave blank for AI):
+// ai, models, agents, stocks, crypto, tech, indonesia, design
+const VALID_SLUGS = ["ai", "models", "agents", "stocks", "crypto", "tech", "indonesia", "design"];
 const PARAM_SLUG = (args.widgetParameter || "ai").trim().toLowerCase() || "ai";
 const FEED_URL = `${BASE_URL}/feeds/${PARAM_SLUG}.json`;
 const WEB_URL = "https://github.com/juanvalno/last30days-ipad-widget";
@@ -42,6 +43,7 @@ function buildWidget(result, family) {
   const dividerColor = Color.dynamic(new Color("#E2E8F0"), new Color("#1E293B"));
 
   const topicLabel = (result.data && result.data.label) || PARAM_SLUG.toUpperCase();
+  const modeTag = (result.data && result.data.sort === "hot") ? "Hot" : "Fresh";
 
   // Header
   const header = w.addStack();
@@ -54,7 +56,7 @@ function buildWidget(result, family) {
 
   header.addSpacer();
 
-  const badge = header.addText(result.offline ? "Cached" : "last30days");
+  const badge = header.addText(result.offline ? "Cached" : `${modeTag} · ${result.data.window_days || 30}d`);
   badge.font = Font.semiboldSystemFont(11);
   badge.textColor = accent;
 
@@ -62,7 +64,7 @@ function buildWidget(result, family) {
 
   if (!result.data || !(result.data.stories || []).length) {
     const empty = w.addText(
-      `No stories yet for "${PARAM_SLUG}". Check BASE_URL and run the GitHub Action once.`
+      `No feed found for "${PARAM_SLUG}".\nValid parameters: ${VALID_SLUGS.join(", ")}`
     );
     empty.font = Font.systemFont(12);
     empty.textColor = muted;
@@ -120,7 +122,7 @@ function buildWidget(result, family) {
   footer.font = Font.systemFont(10);
   footer.textColor = muted;
 
-  w.refreshAfterDate = new Date(Date.now() + 6 * 60 * 60 * 1000);
+  w.refreshAfterDate = new Date(Date.now() + 4 * 60 * 60 * 1000);
   return w;
 }
 
