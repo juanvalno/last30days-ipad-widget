@@ -1,0 +1,151 @@
+{
+  "slug": "ai",
+  "label": "AI",
+  "topic": "AI news models agents",
+  "sort": "fresh",
+  "generated_at": "2026-12-29T14:56:55.870593Z",
+  "window_days": 7,
+  "active_sources": [
+    "Digg",
+    "HN",
+    "News",
+    "Techmeme",
+    "YouTube"
+  ],
+  "source_status": {
+    "arxiv": "ok",
+    "digg": "ok",
+    "github": "ok",
+    "grounding": "unreachable",
+    "hackernews": "ok",
+    "news_rss": "ok",
+    "podcasts": "ok",
+    "polymarket": "unreachable",
+    "reddit": "unreachable",
+    "techmeme": "ok",
+    "youtube": "ok"
+  },
+  "stories": [
+    {
+      "title": "Can America beat China in open AI models?",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-29",
+      "meta": "5 pts · 2 cmt",
+      "summary": "Can America beat China in open AI models?",
+      "score": 0.3422,
+      "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models"
+    },
+    {
+      "title": "Harness Engineering  - How Reliable AI Agents Actually Work?",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-29",
+      "meta": "4,953 views",
+      "summary": "Harness Engineering - How Reliable AI Agents Actually Work? An AI coding agent says that all tests passed. The bug is still there. In 11 minutes we find out what the agent did, and make five fixes to the harness: everything around the model, like the sandbox, the tests, the docs ",
+      "score": 0.3242,
+      "url": "https://www.youtube.com/watch?v=f-HB-VIKKik"
+    },
+    {
+      "title": "Hanwha Systems to build LLM-based AI agents for unmanned combat by 2030",
+      "source": "News",
+      "source_key": "news_rss",
+      "date": "2026-12-29",
+      "meta": "",
+      "summary": "Hanwha Systems to build LLM-based AI agents for unmanned combat by 2030",
+      "score": 0.2624,
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQlpHN1lQSFVjSWFhY1pCcDBGQk14TXo5RDh2NDgxUm83Zk4tQ1V5NktpWVFZTVE0YVpYbzdhUEVXTVNQT3dnWXJnN0M2d24tSV9rMGNRMmd4N3lsUGFLa1NUNzJOQmE5S0ozYXFHWWlGazFUcFVyUXFjREpSMl9tRW1rTFN1LVRDQ1E1YXQ4VmlSSHFjT2lV?oc=5"
+    },
+    {
+      "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-28",
+      "meta": "3 pts",
+      "summary": "Google says it's adding guardrails to prevent Gemini from weakening cryptography Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.” The company’s announcement seems to be the latest response to ongoin",
+      "score": 0.4394,
+      "url": "https://news.ycombinator.com/item?id=51083576"
+    },
+    {
+      "title": "Evidence of distillation in AI models' outputs",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-28",
+      "meta": "3 pts",
+      "summary": "Evidence of distillation in AI models' outputs",
+      "score": 0.311,
+      "url": "https://epoch.ai/publications/evidence-of-distillation"
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-27",
+      "meta": "150 pts · 82 cmt",
+      "summary": "I use Intel Arc Pro B70 for my main local inference server - it’s surprisingly power efficient and more performant than my M4 Max machine with 128gb of memory. With 64gb of ram (+32gb of vram) it fits pretty large MOE models with great performance. Because my inference is powered",
+      "score": 0.3735,
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+    },
+    {
+      "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-27",
+      "meta": "14 pts · 10 cmt",
+      "summary": "Ask HN: Do you have a favorite AI model for programming? Why? There are some folks who claim they only use whatever was released most recently, regardless of lab, though I don't fully understand why you'd want change your tools more often than you can get used to their quirks and",
+      "score": 0.3616,
+      "url": "https://news.ycombinator.com/item?id=51072284"
+    },
+    {
+      "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+      "source": "Techmeme",
+      "source_key": "techmeme",
+      "date": "2026-12-27",
+      "meta": "",
+      "summary": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+      "score": 0.3172,
+      "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html"
+    },
+    {
+      "title": "Show HN: FitCheck – estimate which local AI models your GPU can run",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-27",
+      "meta": "6 pts · 1 cmt",
+      "summary": "Show HN: FitCheck – estimate which local AI models your GPU can run",
+      "score": 0.2951,
+      "url": "https://redlinecortex.itch.io/fitcheck"
+    },
+    {
+      "title": "Ask HN: Why are certain projects AI-rewrite resistent?",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-27",
+      "meta": "3 pts · 2 cmt",
+      "summary": "Ask HN: Why are certain projects AI-rewrite resistent? After multiple years of both Rust and powerful AI models, we've seen incredible projects such as unkernel [0], the artcraft-stack [1], countless browser and javascript engines. But some projects have not seen a serious rewrit",
+      "score": 0.2878,
+      "url": "https://news.ycombinator.com/item?id=51072317"
+    },
+    {
+      "title": "RSIBench’s AI agents improved their own harnesses. The upgrades had fine print",
+      "source": "Digg",
+      "source_key": "digg",
+      "date": "2026-12-26",
+      "meta": "55 diggs",
+      "summary": "RSIBench’s researchers report that seven models improved overall on unseen tasks by editing their own harnesses for five rounds, without changing model weights. Average lift was 3.75 percentage points. Claude Opus 5 gained 8.33 points; GPT-5.5 gained 0.55 overall but lost 8.33 on",
+      "score": 0.4487,
+      "url": "https://digg.com/ai/5513o97a"
+    },
+    {
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-26",
+      "meta": "64 pts · 74 cmt",
+      "summary": "Ask HN: What skills do you want to develop or improve in 2027? Thread for 2026: https://news.ycombinator.com/item?id=46385197 Thread for 2025: https://news.ycombinator.com/item?id=42509408 Thread for 2024: https://news.ycombinator.com/item?id=38782613 Thread for 2023: https://new",
+      "score": 0.4176,
+      "url": "https://news.ycombinator.com/item?id=51067587"
+    }
+  ],
+  "markets": []
+}

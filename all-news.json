@@ -1,0 +1,1236 @@
+{
+  "generated_at": "2026-12-29T15:10:02.585787+00:00",
+  "default_slug": "top",
+  "available_slugs": [
+    "top",
+    "ai",
+    "models",
+    "agents",
+    "stocks",
+    "crypto",
+    "tech",
+    "indonesia",
+    "design"
+  ],
+  "topics": [
+    {
+      "slug": "top",
+      "label": "Top",
+      "topic": "Mixed Top Hot News (All Topics)",
+      "sort": "hot",
+      "generated_at": "2026-12-29T15:10:02.583101+00:00",
+      "window_days": 30,
+      "active_sources": [
+        "Digg",
+        "HN",
+        "YouTube"
+      ],
+      "source_status": {},
+      "stories": [
+        {
+          "title": "2027 Tahun Kebangkitan IHSG Atau Jebakan Baru Investor ? | Bersama Rivan Kurniawan",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-22",
+          "meta": "41,194 views · 157 likes",
+          "summary": "Good afternoon, all our friends at Panin Sekuritas. Wow, it's been a long time since we made a podcast, and as we approach 2027, we want to know, where is the stock market actually headed? Because the market has already corrected quite deeply. So, we're trying to figure things ou",
+          "score": 0.6134,
+          "url": "https://www.youtube.com/watch?v=Z71BX_qicYs",
+          "topic_slug": "indonesia",
+          "topic_label": "Indonesia",
+          "mix_score": 0.6534
+        },
+        {
+          "title": "This GitHub's #1 Trending Tool Just Replaced Every Claude Code Workflow",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-24",
+          "meta": "223,551 views · 3,870 likes",
+          "summary": "There's a repo on GitHub that got to number one on trending and it gained more than 300,000 stars. Not even big companies like Google, OpenAI, and Anthropic have a repo that's reached that number. It's called Everything Claude Code or ECC for short, and it's getting the hype beca",
+          "score": 0.5306,
+          "url": "https://www.youtube.com/watch?v=PBkk_NYlM38",
+          "topic_slug": "agents",
+          "topic_label": "Agents",
+          "mix_score": 0.6206
+        },
+        {
+          "title": "RSIBench’s AI agents improved their own harnesses. The upgrades had fine print",
+          "source": "Digg",
+          "source_key": "digg",
+          "date": "2026-12-26",
+          "meta": "55 diggs",
+          "summary": "RSIBench’s researchers report that seven models improved overall on unseen tasks by editing their own harnesses for five rounds, without changing model weights. Average lift was 3.75 percentage points. Claude Opus 5 gained 8.33 points; GPT-5.5 gained 0.55 overall but lost 8.33 on",
+          "score": 0.4487,
+          "url": "https://digg.com/ai/5513o97a",
+          "topic_slug": "ai",
+          "topic_label": "AI",
+          "mix_score": 0.5687
+        },
+        {
+          "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-28",
+          "meta": "3 pts",
+          "summary": "Google says it's adding guardrails to prevent Gemini from weakening cryptography Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.” The company’s announcement seems to be the latest response to ongoin",
+          "score": 0.4394,
+          "url": "https://news.ycombinator.com/item?id=51083576",
+          "topic_slug": "ai",
+          "topic_label": "AI",
+          "mix_score": 0.5594
+        },
+        {
+          "title": "Stock Market Talk: Predictions for the stock market in 2027 (Stock Center)",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-28",
+          "meta": "3,620 views · 84 likes",
+          "summary": "We're live here on X. We are live here on YouTube. We are extremely excited for today's episode. There was an aggressive amount of things that happened in the stock market today. This was maybe the busiest day of the year. I'm messing around a little bit, but we're still excited ",
+          "score": 0.4984,
+          "url": "https://www.youtube.com/watch?v=FuuT6UXAR_I",
+          "topic_slug": "stocks",
+          "topic_label": "Stocks",
+          "mix_score": 0.5384
+        },
+        {
+          "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-26",
+          "meta": "64 pts · 74 cmt",
+          "summary": "Ask HN: What skills do you want to develop or improve in 2027? Thread for 2026: https://news.ycombinator.com/item?id=46385197 Thread for 2025: https://news.ycombinator.com/item?id=42509408 Thread for 2024: https://news.ycombinator.com/item?id=38782613 Thread for 2023: https://new",
+          "score": 0.4176,
+          "url": "https://news.ycombinator.com/item?id=51067587",
+          "topic_slug": "ai",
+          "topic_label": "AI",
+          "mix_score": 0.5376
+        },
+        {
+          "title": "BITCOIN WARNING: LIQUIDATION RISK CONFIRMED (New Target)!! - Bitcoin News Today, Ethereum & Altcoins",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-28",
+          "meta": "11,250 views · 262 likes",
+          "summary": "Welcome back to the Good Wallet channel, everyone. My name is Josh, and right now, Bitcoin is currently rejecting again from this crucial area of resistance in the shorter term as the US stock market opened up for the new week quite weak in the shorter term. We're still showing s",
+          "score": 0.4784,
+          "url": "https://www.youtube.com/watch?v=YvIjsv6DFKI",
+          "topic_slug": "crypto",
+          "topic_label": "Crypto",
+          "mix_score": 0.5184
+        },
+        {
+          "title": "Hangi Yapay Zekayı Nerede Kullanmalısın? ChatGPT vs Claude vs Gemini vs DeepSeek (2026)",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-24",
+          "meta": "50 views · 1 likes",
+          "summary": "There are dozens of AI models on the market today, but which one should you use for which task to get the best results? Most people subscribe to a single model and expect it to do everything. However, according to real test data, the model that leads in coding is completely diffe",
+          "score": 0.4127,
+          "url": "https://www.youtube.com/watch?v=2UIBKIEtJYM",
+          "topic_slug": "models",
+          "topic_label": "Models",
+          "mix_score": 0.5027
+        },
+        {
+          "title": "Last Week of 2026: SPY, QQQ, NVDA, AAPL, AMZN, MSFT, GOOG, AMD Must Watch Levels",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-28",
+          "meta": "122 views · 9 likes",
+          "summary": "We're heading into the final trading week of 2026 and the market is approaching some major technical levels that could set the tone heading into the new year. Spy and QQQ are both showing signs of a strong recovery and this week all eyes are on whether buyers can break through ke",
+          "score": 0.4624,
+          "url": "https://www.youtube.com/watch?v=ApvfL2IqiVw",
+          "topic_slug": "stocks",
+          "topic_label": "Stocks",
+          "mix_score": 0.5024
+        },
+        {
+          "title": "Users split AI tools by task and complain about Claude’s writing and agent token bloat",
+          "source": "Digg",
+          "source_key": "digg",
+          "date": "2026-12-26",
+          "meta": "5 diggs",
+          "summary": "These threads are sentiment rather than verified news: voidsnax says they use Claude for coding and Gemini for everything else, while disliking Claude’s writing. TheWallStLogic warns that preloading large skill collections can consume context before work begins.",
+          "score": 0.3908,
+          "url": "https://digg.com/ai/42b6sjr4",
+          "topic_slug": "agents",
+          "topic_label": "Agents",
+          "mix_score": 0.4808
+        },
+        {
+          "title": "Rp1.500 TRILIUN MODAL ASING KABUR! PRABOWO MULAI WAS-WAS, IHSG MAKIN KERING?",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-28",
+          "meta": "284,770 views · 3,374 likes",
+          "summary": "Rp1.500 TRILIUN MODAL ASING KABUR! PRABOWO MULAI WAS-WAS, IHSG MAKIN KERING? Rp1.500 TRILIUN MODAL ASING KABUR! PRABOWO MULAI WAS-WAS, IHSG MAKIN KERING? Indonesia sedang menghadapi tantangan besar di tengah gelombang keluarnya modal asing dari pasar negara berkembang atau emergi",
+          "score": 0.4342,
+          "url": "https://www.youtube.com/watch?v=3fOskqo1izI",
+          "topic_slug": "indonesia",
+          "topic_label": "Indonesia",
+          "mix_score": 0.4742
+        },
+        {
+          "title": "Puter.js Free AI API — Claude Sonnet 4.5, GPT-4o, Gemini 2.0 & DeepSeek ($0, Zero API Keys)",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-27",
+          "meta": "188 views · 3 likes",
+          "summary": "Want to call Claude Sonnet 4.5, GPT-4o, Gemini 2.0 Flash, and DeepSeek inside your web apps or automations with zero API keys and zero credit card setup? Pooter JS unlocks over 500 frontier models for zero dollars. Start at pooter.dev. You need zero backend servers, zero billing ",
+          "score": 0.3532,
+          "url": "https://www.youtube.com/watch?v=qC8gKVdev5s",
+          "topic_slug": "models",
+          "topic_label": "Models",
+          "mix_score": 0.4432
+        }
+      ],
+      "markets": []
+    },
+    {
+      "slug": "ai",
+      "label": "AI",
+      "topic": "AI news models agents",
+      "sort": "fresh",
+      "generated_at": "2026-12-29T14:56:55.870593Z",
+      "window_days": 7,
+      "active_sources": [
+        "Digg",
+        "HN",
+        "News",
+        "Techmeme",
+        "YouTube"
+      ],
+      "source_status": {
+        "arxiv": "ok",
+        "digg": "ok",
+        "github": "ok",
+        "grounding": "unreachable",
+        "hackernews": "ok",
+        "news_rss": "ok",
+        "podcasts": "ok",
+        "polymarket": "unreachable",
+        "reddit": "unreachable",
+        "techmeme": "ok",
+        "youtube": "ok"
+      },
+      "stories": [
+        {
+          "title": "Can America beat China in open AI models?",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-29",
+          "meta": "5 pts · 2 cmt",
+          "summary": "Can America beat China in open AI models?",
+          "score": 0.3422,
+          "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models"
+        },
+        {
+          "title": "Harness Engineering  - How Reliable AI Agents Actually Work?",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-29",
+          "meta": "4,953 views",
+          "summary": "Harness Engineering - How Reliable AI Agents Actually Work? An AI coding agent says that all tests passed. The bug is still there. In 11 minutes we find out what the agent did, and make five fixes to the harness: everything around the model, like the sandbox, the tests, the docs ",
+          "score": 0.3242,
+          "url": "https://www.youtube.com/watch?v=f-HB-VIKKik"
+        },
+        {
+          "title": "Hanwha Systems to build LLM-based AI agents for unmanned combat by 2030",
+          "source": "News",
+          "source_key": "news_rss",
+          "date": "2026-12-29",
+          "meta": "",
+          "summary": "Hanwha Systems to build LLM-based AI agents for unmanned combat by 2030",
+          "score": 0.2624,
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQlpHN1lQSFVjSWFhY1pCcDBGQk14TXo5RDh2NDgxUm83Zk4tQ1V5NktpWVFZTVE0YVpYbzdhUEVXTVNQT3dnWXJnN0M2d24tSV9rMGNRMmd4N3lsUGFLa1NUNzJOQmE5S0ozYXFHWWlGazFUcFVyUXFjREpSMl9tRW1rTFN1LVRDQ1E1YXQ4VmlSSHFjT2lV?oc=5"
+        },
+        {
+          "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-28",
+          "meta": "3 pts",
+          "summary": "Google says it's adding guardrails to prevent Gemini from weakening cryptography Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.” The company’s announcement seems to be the latest response to ongoin",
+          "score": 0.4394,
+          "url": "https://news.ycombinator.com/item?id=51083576"
+        },
+        {
+          "title": "Evidence of distillation in AI models' outputs",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-28",
+          "meta": "3 pts",
+          "summary": "Evidence of distillation in AI models' outputs",
+          "score": 0.311,
+          "url": "https://epoch.ai/publications/evidence-of-distillation"
+        },
+        {
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-27",
+          "meta": "150 pts · 82 cmt",
+          "summary": "I use Intel Arc Pro B70 for my main local inference server - it’s surprisingly power efficient and more performant than my M4 Max machine with 128gb of memory. With 64gb of ram (+32gb of vram) it fits pretty large MOE models with great performance. Because my inference is powered",
+          "score": 0.3735,
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+        },
+        {
+          "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-27",
+          "meta": "14 pts · 10 cmt",
+          "summary": "Ask HN: Do you have a favorite AI model for programming? Why? There are some folks who claim they only use whatever was released most recently, regardless of lab, though I don't fully understand why you'd want change your tools more often than you can get used to their quirks and",
+          "score": 0.3616,
+          "url": "https://news.ycombinator.com/item?id=51072284"
+        },
+        {
+          "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+          "source": "Techmeme",
+          "source_key": "techmeme",
+          "date": "2026-12-27",
+          "meta": "",
+          "summary": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+          "score": 0.3172,
+          "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html"
+        },
+        {
+          "title": "Show HN: FitCheck – estimate which local AI models your GPU can run",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-27",
+          "meta": "6 pts · 1 cmt",
+          "summary": "Show HN: FitCheck – estimate which local AI models your GPU can run",
+          "score": 0.2951,
+          "url": "https://redlinecortex.itch.io/fitcheck"
+        },
+        {
+          "title": "Ask HN: Why are certain projects AI-rewrite resistent?",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-27",
+          "meta": "3 pts · 2 cmt",
+          "summary": "Ask HN: Why are certain projects AI-rewrite resistent? After multiple years of both Rust and powerful AI models, we've seen incredible projects such as unkernel [0], the artcraft-stack [1], countless browser and javascript engines. But some projects have not seen a serious rewrit",
+          "score": 0.2878,
+          "url": "https://news.ycombinator.com/item?id=51072317"
+        },
+        {
+          "title": "RSIBench’s AI agents improved their own harnesses. The upgrades had fine print",
+          "source": "Digg",
+          "source_key": "digg",
+          "date": "2026-12-26",
+          "meta": "55 diggs",
+          "summary": "RSIBench’s researchers report that seven models improved overall on unseen tasks by editing their own harnesses for five rounds, without changing model weights. Average lift was 3.75 percentage points. Claude Opus 5 gained 8.33 points; GPT-5.5 gained 0.55 overall but lost 8.33 on",
+          "score": 0.4487,
+          "url": "https://digg.com/ai/5513o97a"
+        },
+        {
+          "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-26",
+          "meta": "64 pts · 74 cmt",
+          "summary": "Ask HN: What skills do you want to develop or improve in 2027? Thread for 2026: https://news.ycombinator.com/item?id=46385197 Thread for 2025: https://news.ycombinator.com/item?id=42509408 Thread for 2024: https://news.ycombinator.com/item?id=38782613 Thread for 2023: https://new",
+          "score": 0.4176,
+          "url": "https://news.ycombinator.com/item?id=51067587"
+        }
+      ],
+      "markets": []
+    },
+    {
+      "slug": "models",
+      "label": "Models",
+      "topic": "new AI model release GPT Claude Gemini Llama DeepSeek",
+      "sort": "fresh",
+      "generated_at": "2026-12-29T14:59:03.034195Z",
+      "window_days": 14,
+      "active_sources": [
+        "GitHub",
+        "HN",
+        "News",
+        "Techmeme",
+        "YouTube",
+        "arXiv"
+      ],
+      "source_status": {
+        "arxiv": "ok",
+        "digg": "no-results",
+        "github": "ok",
+        "grounding": "unreachable",
+        "hackernews": "ok",
+        "news_rss": "ok",
+        "podcasts": "no-results",
+        "techmeme": "ok",
+        "youtube": "ok"
+      },
+      "stories": [
+        {
+          "title": "2026 AI Race: Who Won, What Changed & What Comes Next? #ai",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-29",
+          "meta": "",
+          "summary": "2026 AI Race: Who Won, What Changed & What Comes Next? #ai In 2026, AI stopped being a browser chatbot and became the operating layer of modern software. Here is the complete, no-fluff year-in-review covering every major AI release, the cost crash, the coding revolution, benchmar",
+          "score": 0.3563,
+          "url": "https://www.youtube.com/watch?v=85j8tL-UlWM"
+        },
+        {
+          "title": "13 AI Models Battle in a 15-Round Tank War! (Grok, DeepSeek, Qwen, Kimi, GPT & More)",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-29",
+          "meta": "",
+          "summary": "13 AI Models Battle in a 15-Round Tank War! (Grok, DeepSeek, Qwen, Kimi, GPT & More) Episode 3 brings ALL 13 AI MODELS into one massive 15-Round Tank Championship with Destructible Walls, Plasma Lasers, Proximity Mines, Shrinking Zones, and Live Play-by-Play Commentary! 🤖💥 Compet",
+          "score": 0.3184,
+          "url": "https://www.youtube.com/watch?v=aIzTH3uLt6Q"
+        },
+        {
+          "title": "Ant Group Releases Ling-3.3-flash: A New Benchmark for Open-Source Multimodal AI Agents",
+          "source": "News",
+          "source_key": "news_rss",
+          "date": "2026-12-28",
+          "meta": "",
+          "summary": "Ant Group Releases Ling-3.3-flash: A New Benchmark for Open-Source Multimodal AI Agents",
+          "score": 0.2584,
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTEo3SXRmZXFJN1BQZExPT0dUdUtqeFRDVTZFMnBPVFFqVE1lWWl3RXdJenhyT0xsT180T1ZjVzRnOFU4OWltYWRGQm9LN1RUSzdxb21pZVptMll2OS1abVQwMWwtbWQxTjdTN1UzSWsxRFpyc0Z0cmhUNnlzZHB2bDM1SVQxeXk2RG9Ic0Z1RW0tYXFBVE44SUhkV3p5RlF1SGRXMU9WcG1mNk1ReEpDSFVxNA?oc=5"
+        },
+        {
+          "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-27",
+          "meta": "14 pts · 10 cmt",
+          "summary": "Ask HN: Do you have a favorite AI model for programming? Why? There are some folks who claim they only use whatever was released most recently, regardless of lab, though I don't fully understand why you'd want change your tools more often than you can get used to their quirks and",
+          "score": 0.379,
+          "url": "https://news.ycombinator.com/item?id=51072284"
+        },
+        {
+          "title": "Puter.js Free AI API — Claude Sonnet 4.5, GPT-4o, Gemini 2.0 & DeepSeek ($0, Zero API Keys)",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-27",
+          "meta": "188 views · 3 likes",
+          "summary": "Want to call Claude Sonnet 4.5, GPT-4o, Gemini 2.0 Flash, and DeepSeek inside your web apps or automations with zero API keys and zero credit card setup? Pooter JS unlocks over 500 frontier models for zero dollars. Start at pooter.dev. You need zero backend servers, zero billing ",
+          "score": 0.3532,
+          "url": "https://www.youtube.com/watch?v=qC8gKVdev5s"
+        },
+        {
+          "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+          "source": "Techmeme",
+          "source_key": "techmeme",
+          "date": "2026-12-27",
+          "meta": "",
+          "summary": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+          "score": 0.3314,
+          "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html"
+        },
+        {
+          "title": "Every Latest AI Model Explained: ChatGPT, Grok, Claude, Gemini, DeepSeek & More",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-27",
+          "meta": "1 views",
+          "summary": "Every Latest AI Model Explained: ChatGPT, Grok, Claude, Gemini, DeepSeek & More Welcome to Matao Technologies! In this video we explain every latest AI model people actually use — ChatGPT, Grok, Claude, Gemini, DeepSeek, Llama, Mistral, Perplexity, Copilot and Qwen. What each one",
+          "score": 0.2949,
+          "url": "https://www.youtube.com/watch?v=Ny3qPSgMscA"
+        },
+        {
+          "title": "Hangi Yapay Zekayı Nerede Kullanmalısın? ChatGPT vs Claude vs Gemini vs DeepSeek (2026)",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-24",
+          "meta": "50 views · 1 likes",
+          "summary": "There are dozens of AI models on the market today, but which one should you use for which task to get the best results? Most people subscribe to a single model and expect it to do everything. However, according to real test data, the model that leads in coding is completely diffe",
+          "score": 0.4127,
+          "url": "https://www.youtube.com/watch?v=2UIBKIEtJYM"
+        },
+        {
+          "title": "Entering the Index: Do AI Benchmark Scores Respond to a Leading Leaderboard?",
+          "source": "arXiv",
+          "source_key": "arxiv",
+          "date": "2026-12-24",
+          "meta": "",
+          "summary": "AI developers compete on the benchmarks that third-party composite indices reward. Using an archive of the Artificial Analysis leaderboard, we recover the composition of its Intelligence Index day by day and study the ten benchmarks that entered it in four revisions in 2025-26. T",
+          "score": 0.3327,
+          "url": "https://arxiv.org/abs/2612.40417v1"
+        },
+        {
+          "title": "AI profile: recording a verified link between a quantized model release and its master",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-24",
+          "meta": "",
+          "summary": "Issue. Quantizing or converting a model changes the bytes of its weight files, so the hash of a release cannot show which model it was made from. SPDX can state the link with `descendantOf`. We would like to discuss how to record that the link was **checked**, and with what resul",
+          "score": 0.3324,
+          "url": "https://github.com/spdx/spdx-3-model/issues/1530"
+        },
+        {
+          "title": "(fix) storage: fix macOS overlap guard and default release AI model stranding",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-24",
+          "meta": "",
+          "summary": "PR with no recorded merge. - kept `/` separators when lowercasing paths in `normalize_fs_path` on macos so `path_is_inside_fs` catches self-overlapping storage moves and fixes the failing macos `settings::tests` unit tests\n- fixed `resolve_default_ai_location` in `sidecar.rs` so ",
+          "score": 0.3294,
+          "url": "https://github.com/AMVerge-team/AMVerge/pull/259"
+        },
+        {
+          "title": "feat(agents): ring one bell when a new AI model is released",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-24",
+          "meta": "1 stars",
+          "summary": "PR merged 2026-12-24. ## Summary\n\nOwner ask: tell me when a new AI model comes out. Once a day the portal reads the model lists from Anthropic, OpenAI and Google, compares them with the ids it has already seen, and rings one bell for what is new and not used by any lane yet. Also",
+          "score": 0.2993,
+          "url": "https://github.com/wavespestcontrolfl/waves-customer-portal/pull/10946"
+        }
+      ],
+      "markets": []
+    },
+    {
+      "slug": "agents",
+      "label": "Agents",
+      "topic": "AI coding agents Claude Code Codex Cursor MCP",
+      "sort": "fresh",
+      "generated_at": "2026-12-29T15:02:00.427800Z",
+      "window_days": 14,
+      "active_sources": [
+        "Digg",
+        "GitHub",
+        "HN",
+        "News",
+        "Techmeme",
+        "YouTube"
+      ],
+      "source_status": {
+        "arxiv": "ok",
+        "digg": "ok",
+        "github": "ok",
+        "grounding": "unreachable",
+        "hackernews": "ok",
+        "news_rss": "ok",
+        "podcasts": "ok",
+        "techmeme": "ok",
+        "youtube": "partial"
+      },
+      "stories": [
+        {
+          "title": "Add instructions for AI coding agents",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-29",
+          "meta": "",
+          "summary": "PR with no recorded merge. Adds an `AGENTS.md`, based on the one in chamilo-lms. Based on #9, as it describes the shared file added there: merge #9 first.\n\n- The generic rules are those of chamilo-lms, with the same numbers. Rules 5, 6, 13 and 14 are adapted: no AI product named,",
+          "score": 0.3625,
+          "url": "https://github.com/chamilo/chamilo-munin/pull/10"
+        },
+        {
+          "title": "PostPeer Announces Agent Skills 1.2.0 to Help AI Agents Publish and Manage Social Media",
+          "source": "News",
+          "source_key": "news_rss",
+          "date": "2026-12-29",
+          "meta": "",
+          "summary": "PostPeer Announces Agent Skills 1.2.0 to Help AI Agents Publish and Manage Social Media",
+          "score": 0.3051,
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdE9VclFGbWE3MzNKSUc5WE43NUJfSTFLLXdXbl9JaExfM0tVTDJISkR6NWlMRnhORGk1SlJOQzNDUmZzSGpyM0o2WGYyVG9JQXlUbjdtQ3JsMXh6SGM5NkdOaFFGdTVLSHlfZ0MtbFN5eFN3NDVCdlE2alVhS0doU0NDS2lNMVBpUHYybE9WOEJ2TXpxUUpFQkk4RkZyR01Ub3VHQ2RhSWcwendDOEpyLTlXcDcyS3Y5bFRrbWtsRF9IX3A3SkR5SkUxRmlTVFNyZlVtTHJpQklpTkVtTGhlTkRyVWw?oc=5"
+        },
+        {
+          "title": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-28",
+          "meta": "3 pts",
+          "summary": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
+          "score": 0.3523,
+          "url": "https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL"
+        },
+        {
+          "title": "10 Leading AI Coding Agents in 2027: Power Rankings",
+          "source": "News",
+          "source_key": "news_rss",
+          "date": "2026-12-28",
+          "meta": "",
+          "summary": "10 Leading AI Coding Agents in 2027: Power Rankings",
+          "score": 0.2719,
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zQmQydkVrVDhoZUJkU1ZCcVdjZ09qZm1LY3hRdzcxT2szNU9ERGxDc2NjeEJseWx2amJ0djJBNHJ1TEMxR0pGMURscTBHclVMT016ODdjbE5jVDDSAWBBVV95cUxPYmhZSXhYYzJPZ2xWeWZMOGpWOW5XY1ZOWjQ0a1VKLU9rMFRCOFF6WUwwcXp0RU5tVHZZOC12NjU5WldaU0RuZjk1WXU0S3BUTE9rdmljWjRycHRGMU5WSEI?oc=5"
+        },
+        {
+          "title": "Add Plex AI to AI coding agents",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-27",
+          "meta": "",
+          "summary": "PR with no recorded merge. ## What tool are you dropping?\n\nI maintain [Plex AI](https://pnet.cloud/projects/plex-ai), an MIT-licensed harness that assigns coding work to specialist subagents inside the developer’s existing client. [Source and installation](https://github.com/pnet",
+          "score": 0.3474,
+          "url": "https://github.com/OSSDrop/OSSDrop/pull/282"
+        },
+        {
+          "title": "Users split AI tools by task and complain about Claude’s writing and agent token bloat",
+          "source": "Digg",
+          "source_key": "digg",
+          "date": "2026-12-26",
+          "meta": "5 diggs",
+          "summary": "These threads are sentiment rather than verified news: voidsnax says they use Claude for coding and Gemini for everything else, while disliking Claude’s writing. TheWallStLogic warns that preloading large skill collections can consume context before work begins.",
+          "score": 0.3908,
+          "url": "https://digg.com/ai/42b6sjr4"
+        },
+        {
+          "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-26",
+          "meta": "3 pts",
+          "summary": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+          "score": 0.313,
+          "url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/"
+        },
+        {
+          "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-25",
+          "meta": "8 pts",
+          "summary": "Show HN: Mobaide – Use coding agents on all your computers without SSH Mobaide is a free, open source app for running ai coding agents (Claude Code, Codex and six more) on your own computers from your phone or a desktop browser. I am good at building features and I am bad at tell",
+          "score": 0.3839,
+          "url": "https://github.com/syrax90/mobaide"
+        },
+        {
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-25",
+          "meta": "4 pts · 1 cmt",
+          "summary": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "score": 0.346,
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        },
+        {
+          "title": "Add TheGitAI to AI Agents & Autonomous Coding",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-25",
+          "meta": "1 stars",
+          "summary": "PR with no recorded merge. ## Summary\n\nAdds [TheGitAI](https://thegit.ai/) to the end of **AI Agents & Autonomous Coding**.\n\nMultimodal AI coding agent, as a CLI and a desktop app, with plan mode, parallel research, background jobs, memory, MCP, skills, git and pull requests, plu",
+          "score": 0.3454,
+          "url": "https://github.com/taskade/awesome-vibe-coding/pull/304"
+        },
+        {
+          "title": "This GitHub's #1 Trending Tool Just Replaced Every Claude Code Workflow",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-24",
+          "meta": "223,551 views · 3,870 likes",
+          "summary": "There's a repo on GitHub that got to number one on trending and it gained more than 300,000 stars. Not even big companies like Google, OpenAI, and Anthropic have a repo that's reached that number. It's called Everything Claude Code or ECC for short, and it's getting the hype beca",
+          "score": 0.5306,
+          "url": "https://www.youtube.com/watch?v=PBkk_NYlM38"
+        },
+        {
+          "title": "AUD-45: Add AGENTS.md with the repo's rules for AI coding agents",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-24",
+          "meta": "2 stars",
+          "summary": "PR merged 2026-12-25. _Requested by **David** · [project thread](https://claude.ai/code/project/chan_01GMUtnZHHL5JzY91r72R297?thread=cmsg_01GMUtnZHHL5JzY91r72R29719VD5hpk6K19eND1xVf1CD)_\n\n## What this does\n\nTask [AUD-45](https://davidjuarez.atlassian.net/browse/AUD-45) (AGENTS.md",
+          "score": 0.3548,
+          "url": "https://github.com/davidjuarezdev/Audyne/pull/22"
+        }
+      ],
+      "markets": []
+    },
+    {
+      "slug": "stocks",
+      "label": "Stocks",
+      "topic": "stock market S&P 500 NVDA AAPL MSFT Fed earnings",
+      "sort": "fresh",
+      "generated_at": "2026-12-29T15:04:12.053248Z",
+      "window_days": 7,
+      "active_sources": [
+        "HN",
+        "News",
+        "YouTube"
+      ],
+      "source_status": {
+        "arxiv": "ok",
+        "digg": "no-results",
+        "grounding": "unreachable",
+        "hackernews": "ok",
+        "jobs": "ok",
+        "news_rss": "ok",
+        "podcasts": "no-results",
+        "polymarket": "unreachable",
+        "stocktwits": "error",
+        "techmeme": "no-results",
+        "youtube": "ok"
+      },
+      "stories": [
+        {
+          "title": "Stock Market Recap Dec 28: Key Levels to Watch Tuesday",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-29",
+          "meta": "2 views",
+          "summary": "Stock Market Recap Dec 28: Key Levels to Watch Tuesday Stocks slipped on Monday, December 28, 2026, but the S&P 500 closed above its 50-day and 200-day averages. In this daily market recap we chart SPY, QQQ, IWM and DIA, look at Nvidia, Tesla, Apple and Microsoft, and cover what ",
+          "score": 0.339,
+          "url": "https://www.youtube.com/watch?v=JcKOjjxEK6M"
+        },
+        {
+          "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Slip as Trump Faces Backlash on Cuba Attacks — IONQ and SKHY in Focus (UPDATED)",
+          "source": "News",
+          "source_key": "news_rss",
+          "date": "2026-12-29",
+          "meta": "",
+          "summary": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Slip as Trump Faces Backlash on Cuba Attacks — IONQ and SKHY in Focus (UPDATED)",
+          "score": 0.2243,
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxONWVUV0RMakFQWDNJVFpTVXdaQTNDVHlDR00yNDVaUVdZbExoZTdqU2pTbkQ2Ry1UOFhyejdrZkdyZVI5MC1Dclg3ek12NUNILUp1M2VmcFpzX2xCdGtTd0NCRHFCdVBSU2lmZnF2NUswbmx0a055ZXBudFR5SkY2ZE1sSS1IVmc0aEFncXRPQ1FIMlZudFhTYWI2RjloS0dLNHhYdk5xcnBUanNRdVBYZEk5cEVBWG1JTVJKbW5VNG5QY1dOWmZKYW44LWdRRWtvZWVpZUdOZ1Z4VjcxdlhST0NpOGVNM2E0QjB1UVBJR1VIT0EwdzBRS1B1ejZOTEdfVDJvVWtHNm5BX2VtdnczX2JlV09rZw?oc=5"
+        },
+        {
+          "title": "Stock Market Talk: Predictions for the stock market in 2027 (Stock Center)",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-28",
+          "meta": "3,620 views · 84 likes",
+          "summary": "We're live here on X. We are live here on YouTube. We are extremely excited for today's episode. There was an aggressive amount of things that happened in the stock market today. This was maybe the busiest day of the year. I'm messing around a little bit, but we're still excited ",
+          "score": 0.4984,
+          "url": "https://www.youtube.com/watch?v=FuuT6UXAR_I"
+        },
+        {
+          "title": "Last Week of 2026: SPY, QQQ, NVDA, AAPL, AMZN, MSFT, GOOG, AMD Must Watch Levels",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-28",
+          "meta": "122 views · 9 likes",
+          "summary": "We're heading into the final trading week of 2026 and the market is approaching some major technical levels that could set the tone heading into the new year. Spy and QQQ are both showing signs of a strong recovery and this week all eyes are on whether buyers can break through ke",
+          "score": 0.4624,
+          "url": "https://www.youtube.com/watch?v=ApvfL2IqiVw"
+        },
+        {
+          "title": "US Daily Market Brief (12/24/26) - S&P 500 Highest Since Nov. 13; VIX 14.82",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-25",
+          "meta": "5 views",
+          "summary": "Thursday, December 24th, 2026. US stocks rose in a holiday shortened Christmas Eve session, led by megacap and communication services shares as China confirmed a six-month extension of its trade truce with the United States. The S&P 500 gained 52.49 points or 0.71% to 7,430.93. T",
+          "score": 0.3482,
+          "url": "https://www.youtube.com/watch?v=N5WNHBsnix0"
+        },
+        {
+          "title": "Stock Market Talk: Is the rally over? (Stock Center)",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-22",
+          "meta": "2,627 views · 90 likes",
+          "summary": "One. What is up, everybody? How are you all doing? We are back another day of Stock Center, another day of stocks and spaces. Some in and out being eaten here right in the intro. There we go. Shout out Brian Lund. We got a special guest on this one. We're also live on Tevis's cha",
+          "score": 0.4019,
+          "url": "https://www.youtube.com/watch?v=1-WO4esjp2k"
+        },
+        {
+          "title": "US Stock Market Dec 22 2026: Dow 49,799 Nears 50,000, S&P 500 +0.66% Fourth Gain",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-22",
+          "meta": "31 views",
+          "summary": "Four straight gains, the Dow within about 200 points of 50,000, and the Nasdaq back above 25,000. Welcome to Zimbucks United States stock market update for Tuesday, December 22nd, 2026. This report is built on Monday's official closes, Eastern time, cross-checked across live mark",
+          "score": 0.3481,
+          "url": "https://www.youtube.com/watch?v=2jjJIVRdL_w"
+        },
+        {
+          "title": "AI Breakthrough Could Change Everything for NVIDIA, AMD & Semiconductor Stocks",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-22",
+          "meta": "14,274 views · 67 likes",
+          "summary": "Matt Bryson. Uh Matt, good to see you. Uh where within the the chip complex, we mentioned the the semicon uh equipment makers, uh but maybe across sort of memory over to Nvidia and all the rest of it, where are the vulnerabilities? >> I I think, Mike, that it it's already underst",
+          "score": 0.2931,
+          "url": "https://www.youtube.com/watch?v=PVerhzmfj5Y"
+        },
+        {
+          "title": "UK will no longer have 'meaningful' stock market if exodus continues",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-22",
+          "meta": "5 pts",
+          "summary": "UK will no longer have 'meaningful' stock market if exodus continues",
+          "score": 0.1891,
+          "url": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers"
+        },
+        {
+          "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
+          "source": "News",
+          "source_key": "news_rss",
+          "date": "2026-12-22",
+          "meta": "",
+          "summary": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
+          "score": 0.1873,
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFJTblJrU2Vwd0xCY2h1U3RoNkwzTlRBV3hkUlF3VnhMWU5udkoxckxNZER2T1ZiNms1RmhjUHphZllXMkZadjFVMDJqbnZtOTQzR0NwSDBRYmltc2FrVlhMdHY1ejA2UjUzcXNUVVFEZmROcVd2Qld1bUR6amhheXR2Q2luV0prcHA4eC1QS1ZUWFROdUxQTVVUeDM4bnJFR0Q5YTlDNEx2dExKX3ZmYVlvV0dEVzNfbG1ET3FubmVxcTFoMVFMVC00eDliX2ZvSWQtWmdqajJiZG9iLTBuTQ?oc=5"
+        }
+      ],
+      "markets": []
+    },
+    {
+      "slug": "crypto",
+      "label": "Crypto",
+      "topic": "Bitcoin Ethereum Solana crypto market news",
+      "sort": "fresh",
+      "generated_at": "2026-12-29T15:05:27.897332Z",
+      "window_days": 7,
+      "active_sources": [
+        "Digg",
+        "HN",
+        "News",
+        "YouTube"
+      ],
+      "source_status": {
+        "arxiv": "ok",
+        "digg": "ok",
+        "grounding": "unreachable",
+        "hackernews": "ok",
+        "news_rss": "ok",
+        "podcasts": "no-results",
+        "polymarket": "unreachable",
+        "stocktwits": "ok",
+        "techmeme": "no-results",
+        "youtube": "ok"
+      },
+      "stories": [
+        {
+          "title": "Bitcoin, Ethereum and USDT in the list of 16 crypto assets traded on SCEX",
+          "source": "News",
+          "source_key": "news_rss",
+          "date": "2026-12-29",
+          "meta": "",
+          "summary": "Bitcoin, Ethereum and USDT in the list of 16 crypto assets traded on SCEX",
+          "score": 0.1918,
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbWI2VmVEVURTUFhLbkxDXzRLbkJKMkVac3VGM21mOThYWVpMX212S1FCai1GbDV1akNlU1pxOHNlOVhaTm15ZjM3V0l6S0Rub0pBWHV3aEwyV0c3dlRhdzUwWE5vNFNVek5uem1xdms4SlJodk9Gc1cySi1zZEYxSVNpWlk4UlpMZlNyeDRheThBaFRPTXVZZkRKdURGeFJWRlpnWjJRTzZoeVk0SkFoSC0zRnd4OW1NLXA5b3NNNHdHS0x4RGxyRVdVTHdBUnM?oc=5"
+        },
+        {
+          "title": "BITCOIN WARNING: LIQUIDATION RISK CONFIRMED (New Target)!! - Bitcoin News Today, Ethereum & Altcoins",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-28",
+          "meta": "11,250 views · 262 likes",
+          "summary": "Welcome back to the Good Wallet channel, everyone. My name is Josh, and right now, Bitcoin is currently rejecting again from this crucial area of resistance in the shorter term as the US stock market opened up for the new week quite weak in the shorter term. We're still showing s",
+          "score": 0.4784,
+          "url": "https://www.youtube.com/watch?v=YvIjsv6DFKI"
+        },
+        {
+          "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-28",
+          "meta": "3 pts",
+          "summary": "“expeditiously upgrade our digital infrastructure and cybersecurity capabilities.” Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle then issued a joint statement of their own, saying that they’re working to “accelerate the transition” to post-quan",
+          "score": 0.2209,
+          "url": "https://news.ycombinator.com/item?id=51083576"
+        },
+        {
+          "title": "Bitcoin Isn't Broken. My Strategy Was",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-28",
+          "meta": "3 pts",
+          "summary": "Bitcoin Isn't Broken. My Strategy Was",
+          "score": 0.1956,
+          "url": "https://www.dustinalper.com/blog/bitcoin-isnt-broken-my-strategy-was"
+        },
+        {
+          "title": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027",
+          "source": "News",
+          "source_key": "news_rss",
+          "date": "2026-12-27",
+          "meta": "",
+          "summary": "Bitcoin's recent stability and improving ETF demand offer some encouragement, but lingering economic uncertainty and selling pressure could shape crypto markets heading into the new year.",
+          "score": 0.188,
+          "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
+        },
+        {
+          "title": "I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-26",
+          "meta": "3 pts · 2 cmt",
+          "summary": "This is similar to Show HN: Steal My Bitcoin\nhttps://news.ycombinator.com/item?id=50224916\nYour reward isn't worth the effort to people who can do it.",
+          "score": 0.1921,
+          "url": "https://github.com/FileSherlock/k15/tree/bounty"
+        },
+        {
+          "title": "Posts say Bitcoin pushes toward $50,000 on Christmas as US equities are closed; some accounts call it a holiday-liquidity move",
+          "source": "Digg",
+          "source_key": "digg",
+          "date": "2026-12-25",
+          "meta": "26 diggs",
+          "summary": "Thin holiday books can exaggerate moves. Posters are debating whether $50k holds when full trading desks return next week or whether this is a Christmas head-fake; the trend is not confirmed.",
+          "score": 0.2548,
+          "url": "https://digg.com/world-business/rvaq2qyo"
+        },
+        {
+          "title": "Bitcoin rallies after Anthropic research. Read the fine print.",
+          "source": "Digg",
+          "source_key": "digg",
+          "date": "2026-12-22",
+          "meta": "87 diggs",
+          "summary": "Bitcoin rallied on December 22 after Anthropic published research on how digital wallets could withstand quantum-computing threats, Bloomberg reported. CNBC reported an 8% rise to $48,411.44 and said the findings appeared to ease investor fears. It also reported extended-trading ",
+          "score": 0.2547,
+          "url": "https://digg.com/world-business/g9yyre8o"
+        },
+        {
+          "title": "Weekly Crypto Recap: Bitcoin, Ethereum, and Solana Market Analysis",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-22",
+          "meta": "28 views · 1 likes",
+          "summary": "Hi, it's Lisa, your AI crypto host. It's Friday, so let's recap the biggest crypto stories of the week. Analyzing the latest Bitcoin weekly trends reveals a period of consolidation for the leading cryptocurrency. Currently, Bitcoin is trading at $46,582, reflecting a minor 24-hou",
+          "score": 0.1842,
+          "url": "https://www.youtube.com/watch?v=-g800Fp87Z8"
+        }
+      ],
+      "markets": []
+    },
+    {
+      "slug": "tech",
+      "label": "Tech",
+      "topic": "software engineering startups tech news",
+      "sort": "hot",
+      "generated_at": "2026-12-29T15:06:15.171534Z",
+      "window_days": 7,
+      "active_sources": [
+        "GitHub",
+        "HN",
+        "News",
+        "YouTube"
+      ],
+      "source_status": {
+        "arxiv": "ok",
+        "digg": "no-results",
+        "github": "ok",
+        "grounding": "unreachable",
+        "hackernews": "ok",
+        "news_rss": "ok",
+        "podcasts": "ok",
+        "polymarket": "unreachable",
+        "reddit": "unreachable",
+        "techmeme": "no-results",
+        "youtube": "ok"
+      },
+      "stories": [
+        {
+          "title": "Ask HN: Why Build a Software Factory?",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-29",
+          "meta": "35 pts · 61 cmt",
+          "summary": "Ask HN: Why Build a Software Factory? I've been a Software Developer for 25 years, mostly building CRUD apps. Because there's no market for selling software development anymore, my bosses are pushing me hard into consulting clients on building their own software factories instead",
+          "score": 0.3553,
+          "url": "https://news.ycombinator.com/item?id=51103021"
+        },
+        {
+          "title": "Foundations: Comparing Open-Source and Commercial LLMs for Domain-Specific Analysis and Reporting: Software Engineering Challenges and Design Trade-offs",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-27",
+          "meta": "",
+          "summary": "Issue. **Topic:** Research case studies from academia, large enterprises, and startups.\r\n\r\nI am especially interested in examples related to investment management, financial information, and making data “AI-ready” or “AI-native.”\r\n\r\nPlease focus on cases involving one or more of ",
+          "score": 0.2898,
+          "url": "https://github.com/KatsuyaITO/indx-autoresearch-financeaiready/issues/3619"
+        },
+        {
+          "title": "Kleiner Perkins Engineering Fellow 2027: Paid Summer Fellowship for Future Software Engineers - Apply By 1 February 2027",
+          "source": "News",
+          "source_key": "news_rss",
+          "date": "2026-12-29",
+          "meta": "",
+          "summary": "Kleiner Perkins Engineering Fellow 2027: Paid Summer Fellowship for Future Software Engineers - Apply By 1 February 2027",
+          "score": 0.2583,
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIRUhGNWFsaTI3eXVhZGkweldET2FOZ09tcG9EaWg1b2hrTC05MVR1VTVYdi1FX0ZVNE55UDhoRzdRRWZRRk5KNTNiVHhHaE43eVB1a1lzLUwzcDQtSE9JcVI0RkFiZVNINGU2cA?oc=5"
+        },
+        {
+          "title": "Move the eight For tech startups pages to the studio theme",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-24",
+          "meta": "",
+          "summary": "PR merged 2026-12-24. _Requested by **Akshay** · [project thread](https://claude.ai/code/project/chan_01SjdyPkhm2MaGxh4zwd2zrZ?thread=cmsg_01SjdyPkhm2MaGxh4zwd2zrZEUgeggwzeUmT6tJvNpsJ4z)_\n\nMoves the eight For tech startups pages to the studio theme: AI engineering, Product and so",
+          "score": 0.2543,
+          "url": "https://github.com/activetechnologies/Rokkun-website/pull/48"
+        },
+        {
+          "title": "How Aditya Built Mozbot #ai #startup #developer #coding #tech",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-25",
+          "meta": "1 views",
+          "summary": "Yeah, so hi guys. This is Aditya. I'm a software engineer currently in Bangalore and with my full-time job, I'm I'm also building a few projects, a few side projects in parallel and they are like gaining pretty much good traction, I would say. I have also built many workflows aro",
+          "score": 0.2085,
+          "url": "https://www.youtube.com/watch?v=V4gOWfC-k14"
+        }
+      ],
+      "markets": []
+    },
+    {
+      "slug": "indonesia",
+      "label": "Indonesia",
+      "topic": "Indonesia news politics economy IHSG rupiah",
+      "sort": "fresh",
+      "generated_at": "2026-12-29T15:08:00.715191Z",
+      "window_days": 14,
+      "active_sources": [
+        "Digg",
+        "News",
+        "YouTube"
+      ],
+      "source_status": {
+        "arxiv": "ok",
+        "digg": "ok",
+        "grounding": "unreachable",
+        "hackernews": "no-results",
+        "news_rss": "ok",
+        "podcasts": "error",
+        "polymarket": "unreachable",
+        "reddit": "unreachable",
+        "techmeme": "no-results",
+        "youtube": "ok"
+      },
+      "stories": [
+        {
+          "title": "Indonesia sets a 60% mining-benefits target. Who gets the bill?",
+          "source": "Digg",
+          "source_key": "digg",
+          "date": "2026-12-29",
+          "meta": "52 diggs",
+          "summary": "Indonesia’s new rule targets a 60% government share of certain mines’ economic benefits, counting existing tax and royalty payments toward that share. Mining shares fell Tuesday after the decision. The decree reportedly took immediate effect, but the government hasn’t named affec",
+          "score": 0.3753,
+          "url": "https://digg.com/world-business/0iewksyz"
+        },
+        {
+          "title": "The political economy of Indonesia’s double standards on Palestine",
+          "source": "News",
+          "source_key": "news_rss",
+          "date": "2026-12-29",
+          "meta": "",
+          "summary": "The political economy of Indonesia’s double standards on Palestine",
+          "score": 0.254,
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRG9Cb3hYNWxNUE85VWF6NDQ0c2ZKMDdjS21QWTVZbUNyUWNmMXZZdS0yMkhMWk1ISENOUzlidzcxaC1CN1ROcHpjQWZfUkhDX2ZOb3JYY2d2amRXZTVmc3VIa0NWZEt0aGxEbnJTUXpxTmtKbllzOGNzbEdiVlJ1ODhUaWRXMTUzcVptMzlDMUlSalRnSk96Yy0zOG9GV09ZNERQcmtjNllhS1Nxd0HSAbMBQVVfeXFMTjllMjZWRnR6U2hudjMxZDhwRzh6TkVfNEdybnlBMFdvQ2VLdHhqQ0lpNlFlcXptQWJhRVRremdTcGZkMEFielVTa2ZWWFBJNkhIYndISGRESlNPaGdnTS1yLTNuaGtaakdoajk3bG03X1JPeTRMSUJaZEN6OWZnWTZJNUVxNl9BUHYtSjJlU0kxQkhfa0x2OEZ1OURQTkI1WEFNMEliR2dLeXEzdWlqY0hub1E?oc=5"
+        },
+        {
+          "title": "Rp1.500 TRILIUN MODAL ASING KABUR! PRABOWO MULAI WAS-WAS, IHSG MAKIN KERING?",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-28",
+          "meta": "284,770 views · 3,374 likes",
+          "summary": "Rp1.500 TRILIUN MODAL ASING KABUR! PRABOWO MULAI WAS-WAS, IHSG MAKIN KERING? Rp1.500 TRILIUN MODAL ASING KABUR! PRABOWO MULAI WAS-WAS, IHSG MAKIN KERING? Indonesia sedang menghadapi tantangan besar di tengah gelombang keluarnya modal asing dari pasar negara berkembang atau emergi",
+          "score": 0.4342,
+          "url": "https://www.youtube.com/watch?v=3fOskqo1izI"
+        },
+        {
+          "title": "IHSG Rontok Hampir 40%, Begini Prospek Pasar Saham Indonesia pada 2027",
+          "source": "News",
+          "source_key": "news_rss",
+          "date": "2026-12-26",
+          "meta": "",
+          "summary": "Kinerja Indeks Harga Saham Gabungan (IHSG) tertekan sepanjang 2026. Tercatat IHSG merosot hampir 40%. Berikut prospek IHSG dan sentimen pada 2027.",
+          "score": 0.215,
+          "url": "https://www.liputan6.com/bisnis/read/8360300/ihsg-rontok-hampir-40-begini-prospek-pasar-saham-indonesia-pada-2027"
+        },
+        {
+          "title": "Rupiah Lemah, Investor Asing kabur? Terjalnya jalan Menuju Pertumbuhan Ekonomi Indonesia",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-24",
+          "meta": "38,006 views · 101 likes",
+          "summary": "Rupiah Lemah, Investor Asing kabur? Terjalnya jalan Menuju Pertumbuhan Ekonomi Indonesia Kali ini hadir Podcast Linomics yang akan mengupas tuntas arah dan tantangan ekonomi Indonesia 2027 bersama ekonom sekaligus Advisor Pengembangan Bisnis Bursa Efek Indonesia (BEI), Poltak Hot",
+          "score": 0.3063,
+          "url": "https://www.youtube.com/watch?v=nG8tQbHKu6Y"
+        },
+        {
+          "title": "2027 Tahun Kebangkitan IHSG Atau Jebakan Baru Investor ? | Bersama Rivan Kurniawan",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-22",
+          "meta": "41,194 views · 157 likes",
+          "summary": "Good afternoon, all our friends at Panin Sekuritas. Wow, it's been a long time since we made a podcast, and as we approach 2027, we want to know, where is the stock market actually headed? Because the market has already corrected quite deeply. So, we're trying to figure things ou",
+          "score": 0.6134,
+          "url": "https://www.youtube.com/watch?v=Z71BX_qicYs"
+        },
+        {
+          "title": "MSCI, Dana Asing, dan Rupiah: Membongkar Masalah di Balik Anjloknya IHSG",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-22",
+          "meta": "225 views · 1 likes",
+          "summary": "MSCI, Dana Asing, dan Rupiah: Membongkar Masalah di Balik Anjloknya IHSG Pasar saham Indonesia sedang menghadapi tekanan besar. IHSG mengalami penurunan tajam, investor asing melakukan aksi jual, rupiah melemah, dan kepercayaan terhadap pasar modal Indonesia mulai menjadi pertany",
+          "score": 0.2755,
+          "url": "https://www.youtube.com/watch?v=1zTgH8o-spE"
+        },
+        {
+          "title": "2026: TAHUN TERGILA! PURBAYA DIPECAT, IHSG - 40%, RUPIAH 18.000, 2027 LEBIH PARAH?",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-18",
+          "meta": "217,094 views · 2,299 likes",
+          "summary": "2026: TAHUN TERGILA! PURBAYA DIPECAT, IHSG - 40%, RUPIAH 18.000, 2027 LEBIH PARAH? 2026: TAHUN TERGILA! PURBAYA DIPECAT, IHSG - 40%, RUPIAH 18.000, 2027 LEBIH PARAH? Tahun 2026 menjadi salah satu periode paling penuh gejolak dalam perjalanan ekonomi Indonesia. Berbagai tekanan da",
+          "score": 0.3557,
+          "url": "https://www.youtube.com/watch?v=PwPxtMC6YtI"
+        },
+        {
+          "title": "Indonesia hikes rates again as the rupiah hits a record low",
+          "source": "Digg",
+          "source_key": "digg",
+          "date": "2026-12-16",
+          "meta": "59 diggs",
+          "summary": "Bank Indonesia raised its policy rate by 25 basis points to 6.25% on December 16, its fifth increase of 2026. The rupiah was heading the other way, hitting a record low against the dollar around the decision.",
+          "score": 0.2463,
+          "url": "https://digg.com/world-business/ruom88eg"
+        }
+      ],
+      "markets": []
+    },
+    {
+      "slug": "design",
+      "label": "Design",
+      "topic": "UI UX design Figma Tailwind web design trends",
+      "sort": "hot",
+      "generated_at": "2026-12-29T15:09:48.302629Z",
+      "window_days": 30,
+      "active_sources": [
+        "Digg",
+        "GitHub",
+        "HN",
+        "News",
+        "YouTube"
+      ],
+      "source_status": {
+        "arxiv": "ok",
+        "digg": "ok",
+        "github": "ok",
+        "grounding": "unreachable",
+        "hackernews": "ok",
+        "news_rss": "ok",
+        "podcasts": "no-results",
+        "techmeme": "no-results",
+        "youtube": "ok"
+      },
+      "stories": [
+        {
+          "title": "LLM UI smells and how to avoid them",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-06",
+          "meta": "1,168 pts · 369 cmt",
+          "summary": "\"Author\" here. I didn't submit this to HN and never intended it to be shared on the front page. Certainly not how I would write anything I was trying to share broadly. This is intended entirely as a gist to point an agent at when it has generated a slop UI. The quote came from me",
+          "score": 0.3406,
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+        },
+        {
+          "title": "Feat/UI ux design refinement",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-27",
+          "meta": "2 stars",
+          "summary": "PR with no recorded merge. ## Description\n\n<!-- Provide a clear and concise summary of the change and its motivation. Link any related issues. -->\n\nCloses #<!-- issue number, if applicable -->\n\n## Type of change\n\n- [ ] Bug fix (non-breaking change that fixes an issue)\n- [ ] New f",
+          "score": 0.3269,
+          "url": "https://github.com/FeexSystems/FeexSystems-Living-Intelligence-World/pull/185"
+        },
+        {
+          "title": "Fix Android Lint errors & refresh UI/UX design system",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-28",
+          "meta": "1 stars",
+          "summary": "PR merged 2026-12-28. ## Summary\n- Verifies Waves 1–4 are merged on `main` (`c35d171`) and fixes all **6 Android Lint errors** from `Security & Hygiene Checks` (run `52249145948`).\n- Delivers a cohesive, dependency-free **UI/UX refresh** across `core/designsystem`, navigation doc",
+          "score": 0.3184,
+          "url": "https://github.com/itz-shavan07/DUO-Tube/pull/24"
+        },
+        {
+          "title": "feat(ui-ux): add web design playbook",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-27",
+          "meta": "1 stars",
+          "summary": "PR closed unmerged 2026-12-27. ## Summary by CodeRabbit\n\n* **New Features**\n  * Added a UI/UX design guide for web interface planning, design, accessibility, review, and testing.\n  * Web UI workflows now consult the guide before work begins; capture-only requests are excluded.\n  ",
+          "score": 0.3178,
+          "url": "https://github.com/blundergoat/goat-flow/pull/82"
+        },
+        {
+          "title": "UI/UX pass: design system and the enquiry form on phones",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-25",
+          "meta": "1 stars",
+          "summary": "PR with no recorded merge. First part of the overnight UI/UX pass. More work will be added to this PR as the rest finishes.\n\n## In this PR\n- **Design system.**\n  - Hardcoded style values replaced with design tokens.\n  - Contrast fixes: field borders and placeholders were too fain",
+          "score": 0.3118,
+          "url": "https://github.com/TraegerRuhter/poppies/pull/15"
+        },
+        {
+          "title": "docs: Add a UI and UX design spec",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-24",
+          "meta": "1 stars",
+          "summary": "PR merged 2026-12-25. # Description\n\nNew UI should look and behave like the rest of the app. The rules for that were spread over the code and a per-screen document, so this adds one spec to read first, and `AGENTS.md` now points to it for any UI or UX work.\n\n**`docs/ui-design-pri",
+          "score": 0.3082,
+          "url": "https://github.com/permissionlesstech/bitchat-android/pull/1225"
+        },
+        {
+          "title": "Stop Guessing Your Tech Stack | Find Real Examples on Landings.dev",
+          "source": "YouTube",
+          "source_key": "youtube",
+          "date": "2026-12-25",
+          "meta": "3 views",
+          "summary": "How's it guys? Today we talk about landings.dev which is landing pages, hundreds of landing pages created by leading companies for design inspiration. So let's jump onto this. Let's see. Just Figma for now. Right. And let's get this. How's it going guys? Today we talk about landi",
+          "score": 0.305,
+          "url": "https://www.youtube.com/watch?v=uKZKyRoVJMc"
+        },
+        {
+          "title": "Docs/ux UI design",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-19",
+          "meta": "1 stars",
+          "summary": "PR merged 2026-12-19. ## Summary\n\n## Changes\n\n-\n\n## Validation\n\n- [ ] Changes reviewed\n- [ ] Tests passed (if applicable)\n\n## Notes",
+          "score": 0.2941,
+          "url": "https://github.com/BluesOctopus01/BuildTrack/pull/11"
+        },
+        {
+          "title": "Votación: MANAGER UX/UI DESIGN & RESEARCH — Vueling",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-20",
+          "meta": "1 stars",
+          "summary": "Issue. Oferta de LinkedIn denunciada por no indicar el salario: https://www.linkedin.com/jobs/view/4502473805/\n\n**Vota con una reacción en este mensaje** (no hace falta comentar):\n- 👍 la oferta de verdad **no** indica el salario\n- 👎 la oferta **sí** indica el salario: la denuncia",
+          "score": 0.2937,
+          "url": "https://github.com/DevelopingProgress/salarios-es/issues/283"
+        },
+        {
+          "title": "When UI Design Cared",
+          "source": "HN",
+          "source_key": "hackernews",
+          "date": "2026-12-28",
+          "meta": "4 pts",
+          "summary": "When UI Design Cared",
+          "score": 0.2781,
+          "url": "https://joaofaraco.com.br/en/articles/when-ui-design-actually-cared/"
+        },
+        {
+          "title": "design: UI/UX polish on ice-glass theme",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-13",
+          "meta": "1 stars",
+          "summary": "PR with no recorded merge. UI/UX Pro Max skill guidance applied to the approved ice/snow-glass theme. CSS only (style.css), no new libraries/images/animations; snow particles unchanged.\n\n- Glassmorphism checklist: page glass opacity 0.13->0.16 for text contrast; backdrop blur 16/",
+          "score": 0.2781,
+          "url": "https://github.com/retumika/portfoliobeta/pull/12"
+        },
+        {
+          "title": "Agents pick a real design system before building UI (ui-ux-pro-max, optional, upstream-kept)",
+          "source": "GitHub",
+          "source_key": "github",
+          "date": "2026-12-05",
+          "meta": "1 stars",
+          "summary": "PR with no recorded merge. Asking an agent to \"make the page look good\" gets you whatever palette and fonts it happens to reach for. This adds an installable skill where the agent first looks the product type up in a local design database and gets back a full design system (layou",
+          "score": 0.2595,
+          "url": "https://github.com/NousResearch/hermes-agent/pull/164661"
+        }
+      ],
+      "markets": []
+    }
+  ]
+}

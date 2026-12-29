@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Last 30d News" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Daily News - last30days</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --fg: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --border: #334155;
+        --fg: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --accent-soft: rgba(96, 165, 250, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: max(20px, env(safe-area-inset-top)) 16px max(32px, env(safe-area-inset-bottom));
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+      line-height: 1.5;
+    }
+    main { max-width: 740px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 14px; }
+    h1 { font-size: 24px; font-weight: 700; margin: 0; letter-spacing: -0.02em; }
+    .updated { font-size: 12px; color: var(--muted); white-space: nowrap; }
+    .topics, .filters { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 10px; }
+    .subtabs { display: flex; gap: 16px; border-bottom: 1px solid var(--border); margin-bottom: 12px; }
+    button.topic, button.pill {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    button.pill { padding: 4px 10px; font-size: 12px; font-weight: 500; }
+    button.topic.active, button.pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    button.sub {
+      border: none;
+      background: none;
+      color: var(--muted);
+      padding: 6px 0 10px;
+      font-size: 13px;
+      font-weight: 600;
+      border-bottom: 2px solid transparent;
+      cursor: pointer;
+    }
+    button.sub.active { color: var(--fg); border-bottom-color: var(--accent); }
+    .list { display: flex; flex-direction: column; gap: 12px; }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    a.card:active { opacity: 0.85; }
+    .meta {
+      display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+      font-size: 12px; color: var(--muted); margin-bottom: 6px;
+    }
+    .badge {
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .title { font-size: 16px; font-weight: 600; margin: 0 0 6px; line-height: 1.35; }
+    .summary { font-size: 14px; color: var(--muted); margin: 0; }
+    footer { margin-top: 24px; font-size: 12px; color: var(--muted); text-align: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 id="heading">AI News</h1>
+      <span class="updated" id="updated">Loading...</span>
+    </header>
+    <div class="topics" id="topics"></div>
+    <div class="subtabs">
+      <button class="sub active" id="tab-stories" type="button">Top Stories</button>
+      <button class="sub" id="tab-markets" type="button">Polymarket</button>
+    </div>
+    <div class="filters" id="filters"></div>
+    <section class="list" id="list"></section>
+    <footer>Powered by last30days · Auto-updated daily at 06:00 WIB</footer>
+  </main>
+  <script>
+    let ALL = { topics: [] };
+    let activeSlug = '';
+    let mode = 'stories';
+    let sourceFilter = 'All';
+    const headingEl = document.getElementById('heading');
+    const topicsEl = document.getElementById('topics');
+    const filtersEl = document.getElementById('filters');
+    const listEl = document.getElementById('list');
+    const updatedEl = document.getElementById('updated');
+    const btnStories = document.getElementById('tab-stories');
+    const btnMarkets = document.getElementById('tab-markets');
+
+    function currentTopic() {
+      return ALL.topics.find((t) => t.slug === activeSlug) || ALL.topics[0];
+    }
+
+    function renderTopics() {
+      topicsEl.innerHTML = '';
+      for (const t of ALL.topics) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'topic' + (t.slug === activeSlug ? ' active' : '');
+        b.textContent = t.label;
+        b.onclick = () => { activeSlug = t.slug; mode = 'stories'; sourceFilter = 'All'; render(); };
+        topicsEl.appendChild(b);
+      }
+    }
+
+    function renderFilters(topic) {
+      filtersEl.innerHTML = '';
+      if (mode !== 'stories') { filtersEl.hidden = true; return; }
+      const sources = topic.active_sources || [];
+      if (sources.length <= 1) { filtersEl.hidden = true; return; }
+      filtersEl.hidden = false;
+      for (const src of ['All', ...sources]) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'pill' + (src === sourceFilter ? ' active' : '');
+        b.textContent = src;
+        b.onclick = () => { sourceFilter = src; render(); };
+        filtersEl.appendChild(b);
+      }
+    }
+
+    function render() {
+      const topic = currentTopic();
+      if (!topic) return;
+      activeSlug = topic.slug;
+      headingEl.textContent = topic.label + ' News';
+      renderTopics();
+      renderFilters(topic);
+      btnStories.classList.toggle('active', mode === 'stories');
+      btnMarkets.classList.toggle('active', mode === 'markets');
+
+      let items = mode === 'stories' ? (topic.stories || []) : (topic.markets || []);
+      if (mode === 'stories' && sourceFilter !== 'All') {
+        items = items.filter((s) => s.source === sourceFilter);
+      }
+
+      listEl.innerHTML = '';
+      if (!items.length) {
+        listEl.innerHTML = '<p class="summary">No items matched this filter today.</p>';
+        return;
+      }
+      for (const item of items) {
+        const a = document.createElement('a');
+        a.className = 'card';
+        a.href = item.url || '#';
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        if (mode === 'stories') {
+          a.innerHTML = `
+            <div class="meta">
+              <span class="badge"></span>
+              ${item.date ? `<span>${item.date}</span>` : ''}
+              ${item.meta ? `<span>${item.meta}</span>` : ''}
+            </div>
+            <h2 class="title"></h2>
+            ${item.summary ? '<p class="summary"></p>' : ''}
+          `;
+          a.querySelector('.badge').textContent = item.source || 'News';
+          a.querySelector('.title').textContent = item.title;
+          if (item.summary) a.querySelector('.summary').textContent = item.summary;
+        } else {
+          a.innerHTML = `
+            <div class="meta"><span class="badge">Polymarket</span></div>
+            <h2 class="title"></h2>
+            ${item.summary ? '<p class="summary"></p>' : ''}
+          `;
+          a.querySelector('.title').textContent = item.title;
+          if (item.summary) a.querySelector('.summary').textContent = item.summary;
+        }
+        listEl.appendChild(a);
+      }
+    }
+
+    btnStories.onclick = () => { mode = 'stories'; render(); };
+    btnMarkets.onclick = () => { mode = 'markets'; render(); };
+
+    fetch('./all-news.json', { cache: 'no-store' })
+      .then((r) => r.json())
+      .then((data) => {
+        ALL = data;
+        const hash = (location.hash || '').replace('#', '').trim();
+        activeSlug = (ALL.topics.find((t) => t.slug === hash) || ALL.topics[0] || {}).slug || '';
+        const dt = data.generated_at ? new Date(data.generated_at) : null;
+        updatedEl.textContent = dt
+          ? 'Updated ' + dt.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' })
+          : '';
+        render();
+      })
+      .catch(() => {
+        updatedEl.textContent = 'Offline';
+        listEl.innerHTML = '<p class="summary">Could not load all-news.json.</p>';
+      });
+  </script>
+</body>
+</html>

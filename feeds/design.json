@@ -1,0 +1,149 @@
+{
+  "slug": "design",
+  "label": "Design",
+  "topic": "UI UX design Figma Tailwind web design trends",
+  "sort": "hot",
+  "generated_at": "2026-12-29T15:09:48.302629Z",
+  "window_days": 30,
+  "active_sources": [
+    "Digg",
+    "GitHub",
+    "HN",
+    "News",
+    "YouTube"
+  ],
+  "source_status": {
+    "arxiv": "ok",
+    "digg": "ok",
+    "github": "ok",
+    "grounding": "unreachable",
+    "hackernews": "ok",
+    "news_rss": "ok",
+    "podcasts": "no-results",
+    "techmeme": "no-results",
+    "youtube": "ok"
+  },
+  "stories": [
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-06",
+      "meta": "1,168 pts · 369 cmt",
+      "summary": "\"Author\" here. I didn't submit this to HN and never intended it to be shared on the front page. Certainly not how I would write anything I was trying to share broadly. This is intended entirely as a gist to point an agent at when it has generated a slop UI. The quote came from me",
+      "score": 0.3406,
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+    },
+    {
+      "title": "Feat/UI ux design refinement",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-27",
+      "meta": "2 stars",
+      "summary": "PR with no recorded merge. ## Description\n\n<!-- Provide a clear and concise summary of the change and its motivation. Link any related issues. -->\n\nCloses #<!-- issue number, if applicable -->\n\n## Type of change\n\n- [ ] Bug fix (non-breaking change that fixes an issue)\n- [ ] New f",
+      "score": 0.3269,
+      "url": "https://github.com/FeexSystems/FeexSystems-Living-Intelligence-World/pull/185"
+    },
+    {
+      "title": "Fix Android Lint errors & refresh UI/UX design system",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-28",
+      "meta": "1 stars",
+      "summary": "PR merged 2026-12-28. ## Summary\n- Verifies Waves 1–4 are merged on `main` (`c35d171`) and fixes all **6 Android Lint errors** from `Security & Hygiene Checks` (run `52249145948`).\n- Delivers a cohesive, dependency-free **UI/UX refresh** across `core/designsystem`, navigation doc",
+      "score": 0.3184,
+      "url": "https://github.com/itz-shavan07/DUO-Tube/pull/24"
+    },
+    {
+      "title": "feat(ui-ux): add web design playbook",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-27",
+      "meta": "1 stars",
+      "summary": "PR closed unmerged 2026-12-27. ## Summary by CodeRabbit\n\n* **New Features**\n  * Added a UI/UX design guide for web interface planning, design, accessibility, review, and testing.\n  * Web UI workflows now consult the guide before work begins; capture-only requests are excluded.\n  ",
+      "score": 0.3178,
+      "url": "https://github.com/blundergoat/goat-flow/pull/82"
+    },
+    {
+      "title": "UI/UX pass: design system and the enquiry form on phones",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-25",
+      "meta": "1 stars",
+      "summary": "PR with no recorded merge. First part of the overnight UI/UX pass. More work will be added to this PR as the rest finishes.\n\n## In this PR\n- **Design system.**\n  - Hardcoded style values replaced with design tokens.\n  - Contrast fixes: field borders and placeholders were too fain",
+      "score": 0.3118,
+      "url": "https://github.com/TraegerRuhter/poppies/pull/15"
+    },
+    {
+      "title": "docs: Add a UI and UX design spec",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-24",
+      "meta": "1 stars",
+      "summary": "PR merged 2026-12-25. # Description\n\nNew UI should look and behave like the rest of the app. The rules for that were spread over the code and a per-screen document, so this adds one spec to read first, and `AGENTS.md` now points to it for any UI or UX work.\n\n**`docs/ui-design-pri",
+      "score": 0.3082,
+      "url": "https://github.com/permissionlesstech/bitchat-android/pull/1225"
+    },
+    {
+      "title": "Stop Guessing Your Tech Stack | Find Real Examples on Landings.dev",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-25",
+      "meta": "3 views",
+      "summary": "How's it guys? Today we talk about landings.dev which is landing pages, hundreds of landing pages created by leading companies for design inspiration. So let's jump onto this. Let's see. Just Figma for now. Right. And let's get this. How's it going guys? Today we talk about landi",
+      "score": 0.305,
+      "url": "https://www.youtube.com/watch?v=uKZKyRoVJMc"
+    },
+    {
+      "title": "Docs/ux UI design",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-19",
+      "meta": "1 stars",
+      "summary": "PR merged 2026-12-19. ## Summary\n\n## Changes\n\n-\n\n## Validation\n\n- [ ] Changes reviewed\n- [ ] Tests passed (if applicable)\n\n## Notes",
+      "score": 0.2941,
+      "url": "https://github.com/BluesOctopus01/BuildTrack/pull/11"
+    },
+    {
+      "title": "Votación: MANAGER UX/UI DESIGN & RESEARCH — Vueling",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-20",
+      "meta": "1 stars",
+      "summary": "Issue. Oferta de LinkedIn denunciada por no indicar el salario: https://www.linkedin.com/jobs/view/4502473805/\n\n**Vota con una reacción en este mensaje** (no hace falta comentar):\n- 👍 la oferta de verdad **no** indica el salario\n- 👎 la oferta **sí** indica el salario: la denuncia",
+      "score": 0.2937,
+      "url": "https://github.com/DevelopingProgress/salarios-es/issues/283"
+    },
+    {
+      "title": "When UI Design Cared",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-28",
+      "meta": "4 pts",
+      "summary": "When UI Design Cared",
+      "score": 0.2781,
+      "url": "https://joaofaraco.com.br/en/articles/when-ui-design-actually-cared/"
+    },
+    {
+      "title": "design: UI/UX polish on ice-glass theme",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-13",
+      "meta": "1 stars",
+      "summary": "PR with no recorded merge. UI/UX Pro Max skill guidance applied to the approved ice/snow-glass theme. CSS only (style.css), no new libraries/images/animations; snow particles unchanged.\n\n- Glassmorphism checklist: page glass opacity 0.13->0.16 for text contrast; backdrop blur 16/",
+      "score": 0.2781,
+      "url": "https://github.com/retumika/portfoliobeta/pull/12"
+    },
+    {
+      "title": "Agents pick a real design system before building UI (ui-ux-pro-max, optional, upstream-kept)",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-05",
+      "meta": "1 stars",
+      "summary": "PR with no recorded merge. Asking an agent to \"make the page look good\" gets you whatever palette and fonts it happens to reach for. This adds an installable skill where the agent first looks the product type up in a local design database and gets back a full design system (layou",
+      "score": 0.2595,
+      "url": "https://github.com/NousResearch/hermes-agent/pull/164661"
+    }
+  ],
+  "markets": []
+}

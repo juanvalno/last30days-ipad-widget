@@ -1,0 +1,119 @@
+{
+  "slug": "crypto",
+  "label": "Crypto",
+  "topic": "Bitcoin Ethereum Solana crypto market news",
+  "sort": "fresh",
+  "generated_at": "2026-12-29T15:05:27.897332Z",
+  "window_days": 7,
+  "active_sources": [
+    "Digg",
+    "HN",
+    "News",
+    "YouTube"
+  ],
+  "source_status": {
+    "arxiv": "ok",
+    "digg": "ok",
+    "grounding": "unreachable",
+    "hackernews": "ok",
+    "news_rss": "ok",
+    "podcasts": "no-results",
+    "polymarket": "unreachable",
+    "stocktwits": "ok",
+    "techmeme": "no-results",
+    "youtube": "ok"
+  },
+  "stories": [
+    {
+      "title": "Bitcoin, Ethereum and USDT in the list of 16 crypto assets traded on SCEX",
+      "source": "News",
+      "source_key": "news_rss",
+      "date": "2026-12-29",
+      "meta": "",
+      "summary": "Bitcoin, Ethereum and USDT in the list of 16 crypto assets traded on SCEX",
+      "score": 0.1918,
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbWI2VmVEVURTUFhLbkxDXzRLbkJKMkVac3VGM21mOThYWVpMX212S1FCai1GbDV1akNlU1pxOHNlOVhaTm15ZjM3V0l6S0Rub0pBWHV3aEwyV0c3dlRhdzUwWE5vNFNVek5uem1xdms4SlJodk9Gc1cySi1zZEYxSVNpWlk4UlpMZlNyeDRheThBaFRPTXVZZkRKdURGeFJWRlpnWjJRTzZoeVk0SkFoSC0zRnd4OW1NLXA5b3NNNHdHS0x4RGxyRVdVTHdBUnM?oc=5"
+    },
+    {
+      "title": "BITCOIN WARNING: LIQUIDATION RISK CONFIRMED (New Target)!! - Bitcoin News Today, Ethereum & Altcoins",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-28",
+      "meta": "11,250 views · 262 likes",
+      "summary": "Welcome back to the Good Wallet channel, everyone. My name is Josh, and right now, Bitcoin is currently rejecting again from this crucial area of resistance in the shorter term as the US stock market opened up for the new week quite weak in the shorter term. We're still showing s",
+      "score": 0.4784,
+      "url": "https://www.youtube.com/watch?v=YvIjsv6DFKI"
+    },
+    {
+      "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-28",
+      "meta": "3 pts",
+      "summary": "“expeditiously upgrade our digital infrastructure and cybersecurity capabilities.” Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle then issued a joint statement of their own, saying that they’re working to “accelerate the transition” to post-quan",
+      "score": 0.2209,
+      "url": "https://news.ycombinator.com/item?id=51083576"
+    },
+    {
+      "title": "Bitcoin Isn't Broken. My Strategy Was",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-28",
+      "meta": "3 pts",
+      "summary": "Bitcoin Isn't Broken. My Strategy Was",
+      "score": 0.1956,
+      "url": "https://www.dustinalper.com/blog/bitcoin-isnt-broken-my-strategy-was"
+    },
+    {
+      "title": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027",
+      "source": "News",
+      "source_key": "news_rss",
+      "date": "2026-12-27",
+      "meta": "",
+      "summary": "Bitcoin's recent stability and improving ETF demand offer some encouragement, but lingering economic uncertainty and selling pressure could shape crypto markets heading into the new year.",
+      "score": 0.188,
+      "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
+    },
+    {
+      "title": "I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-26",
+      "meta": "3 pts · 2 cmt",
+      "summary": "This is similar to Show HN: Steal My Bitcoin\nhttps://news.ycombinator.com/item?id=50224916\nYour reward isn't worth the effort to people who can do it.",
+      "score": 0.1921,
+      "url": "https://github.com/FileSherlock/k15/tree/bounty"
+    },
+    {
+      "title": "Posts say Bitcoin pushes toward $50,000 on Christmas as US equities are closed; some accounts call it a holiday-liquidity move",
+      "source": "Digg",
+      "source_key": "digg",
+      "date": "2026-12-25",
+      "meta": "26 diggs",
+      "summary": "Thin holiday books can exaggerate moves. Posters are debating whether $50k holds when full trading desks return next week or whether this is a Christmas head-fake; the trend is not confirmed.",
+      "score": 0.2548,
+      "url": "https://digg.com/world-business/rvaq2qyo"
+    },
+    {
+      "title": "Bitcoin rallies after Anthropic research. Read the fine print.",
+      "source": "Digg",
+      "source_key": "digg",
+      "date": "2026-12-22",
+      "meta": "87 diggs",
+      "summary": "Bitcoin rallied on December 22 after Anthropic published research on how digital wallets could withstand quantum-computing threats, Bloomberg reported. CNBC reported an 8% rise to $48,411.44 and said the findings appeared to ease investor fears. It also reported extended-trading ",
+      "score": 0.2547,
+      "url": "https://digg.com/world-business/g9yyre8o"
+    },
+    {
+      "title": "Weekly Crypto Recap: Bitcoin, Ethereum, and Solana Market Analysis",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-22",
+      "meta": "28 views · 1 likes",
+      "summary": "Hi, it's Lisa, your AI crypto host. It's Friday, so let's recap the biggest crypto stories of the week. Analyzing the latest Bitcoin weekly trends reveals a period of consolidation for the leading cryptocurrency. Currently, Bitcoin is trading at $46,582, reflecting a minor 24-hou",
+      "score": 0.1842,
+      "url": "https://www.youtube.com/watch?v=-g800Fp87Z8"
+    }
+  ],
+  "markets": []
+}

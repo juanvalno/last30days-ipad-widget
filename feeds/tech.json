@@ -1,0 +1,80 @@
+{
+  "slug": "tech",
+  "label": "Tech",
+  "topic": "software engineering startups tech news",
+  "sort": "hot",
+  "generated_at": "2026-12-29T15:06:15.171534Z",
+  "window_days": 7,
+  "active_sources": [
+    "GitHub",
+    "HN",
+    "News",
+    "YouTube"
+  ],
+  "source_status": {
+    "arxiv": "ok",
+    "digg": "no-results",
+    "github": "ok",
+    "grounding": "unreachable",
+    "hackernews": "ok",
+    "news_rss": "ok",
+    "podcasts": "ok",
+    "polymarket": "unreachable",
+    "reddit": "unreachable",
+    "techmeme": "no-results",
+    "youtube": "ok"
+  },
+  "stories": [
+    {
+      "title": "Ask HN: Why Build a Software Factory?",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-29",
+      "meta": "35 pts · 61 cmt",
+      "summary": "Ask HN: Why Build a Software Factory? I've been a Software Developer for 25 years, mostly building CRUD apps. Because there's no market for selling software development anymore, my bosses are pushing me hard into consulting clients on building their own software factories instead",
+      "score": 0.3553,
+      "url": "https://news.ycombinator.com/item?id=51103021"
+    },
+    {
+      "title": "Foundations: Comparing Open-Source and Commercial LLMs for Domain-Specific Analysis and Reporting: Software Engineering Challenges and Design Trade-offs",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-27",
+      "meta": "",
+      "summary": "Issue. **Topic:** Research case studies from academia, large enterprises, and startups.\r\n\r\nI am especially interested in examples related to investment management, financial information, and making data “AI-ready” or “AI-native.”\r\n\r\nPlease focus on cases involving one or more of ",
+      "score": 0.2898,
+      "url": "https://github.com/KatsuyaITO/indx-autoresearch-financeaiready/issues/3619"
+    },
+    {
+      "title": "Kleiner Perkins Engineering Fellow 2027: Paid Summer Fellowship for Future Software Engineers - Apply By 1 February 2027",
+      "source": "News",
+      "source_key": "news_rss",
+      "date": "2026-12-29",
+      "meta": "",
+      "summary": "Kleiner Perkins Engineering Fellow 2027: Paid Summer Fellowship for Future Software Engineers - Apply By 1 February 2027",
+      "score": 0.2583,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIRUhGNWFsaTI3eXVhZGkweldET2FOZ09tcG9EaWg1b2hrTC05MVR1VTVYdi1FX0ZVNE55UDhoRzdRRWZRRk5KNTNiVHhHaE43eVB1a1lzLUwzcDQtSE9JcVI0RkFiZVNINGU2cA?oc=5"
+    },
+    {
+      "title": "Move the eight For tech startups pages to the studio theme",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-24",
+      "meta": "",
+      "summary": "PR merged 2026-12-24. _Requested by **Akshay** · [project thread](https://claude.ai/code/project/chan_01SjdyPkhm2MaGxh4zwd2zrZ?thread=cmsg_01SjdyPkhm2MaGxh4zwd2zrZEUgeggwzeUmT6tJvNpsJ4z)_\n\nMoves the eight For tech startups pages to the studio theme: AI engineering, Product and so",
+      "score": 0.2543,
+      "url": "https://github.com/activetechnologies/Rokkun-website/pull/48"
+    },
+    {
+      "title": "How Aditya Built Mozbot #ai #startup #developer #coding #tech",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-25",
+      "meta": "1 views",
+      "summary": "Yeah, so hi guys. This is Aditya. I'm a software engineer currently in Bangalore and with my full-time job, I'm I'm also building a few projects, a few side projects in parallel and they are like gaining pretty much good traction, I would say. I have also built many workflows aro",
+      "score": 0.2085,
+      "url": "https://www.youtube.com/watch?v=V4gOWfC-k14"
+    }
+  ],
+  "markets": []
+}

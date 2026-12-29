@@ -1,0 +1,129 @@
+{
+  "slug": "stocks",
+  "label": "Stocks",
+  "topic": "stock market S&P 500 NVDA AAPL MSFT Fed earnings",
+  "sort": "fresh",
+  "generated_at": "2026-12-29T15:04:12.053248Z",
+  "window_days": 7,
+  "active_sources": [
+    "HN",
+    "News",
+    "YouTube"
+  ],
+  "source_status": {
+    "arxiv": "ok",
+    "digg": "no-results",
+    "grounding": "unreachable",
+    "hackernews": "ok",
+    "jobs": "ok",
+    "news_rss": "ok",
+    "podcasts": "no-results",
+    "polymarket": "unreachable",
+    "stocktwits": "error",
+    "techmeme": "no-results",
+    "youtube": "ok"
+  },
+  "stories": [
+    {
+      "title": "Stock Market Recap Dec 28: Key Levels to Watch Tuesday",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-29",
+      "meta": "2 views",
+      "summary": "Stock Market Recap Dec 28: Key Levels to Watch Tuesday Stocks slipped on Monday, December 28, 2026, but the S&P 500 closed above its 50-day and 200-day averages. In this daily market recap we chart SPY, QQQ, IWM and DIA, look at Nvidia, Tesla, Apple and Microsoft, and cover what ",
+      "score": 0.339,
+      "url": "https://www.youtube.com/watch?v=JcKOjjxEK6M"
+    },
+    {
+      "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Slip as Trump Faces Backlash on Cuba Attacks — IONQ and SKHY in Focus (UPDATED)",
+      "source": "News",
+      "source_key": "news_rss",
+      "date": "2026-12-29",
+      "meta": "",
+      "summary": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Slip as Trump Faces Backlash on Cuba Attacks — IONQ and SKHY in Focus (UPDATED)",
+      "score": 0.2243,
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxONWVUV0RMakFQWDNJVFpTVXdaQTNDVHlDR00yNDVaUVdZbExoZTdqU2pTbkQ2Ry1UOFhyejdrZkdyZVI5MC1Dclg3ek12NUNILUp1M2VmcFpzX2xCdGtTd0NCRHFCdVBSU2lmZnF2NUswbmx0a055ZXBudFR5SkY2ZE1sSS1IVmc0aEFncXRPQ1FIMlZudFhTYWI2RjloS0dLNHhYdk5xcnBUanNRdVBYZEk5cEVBWG1JTVJKbW5VNG5QY1dOWmZKYW44LWdRRWtvZWVpZUdOZ1Z4VjcxdlhST0NpOGVNM2E0QjB1UVBJR1VIT0EwdzBRS1B1ejZOTEdfVDJvVWtHNm5BX2VtdnczX2JlV09rZw?oc=5"
+    },
+    {
+      "title": "Stock Market Talk: Predictions for the stock market in 2027 (Stock Center)",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-28",
+      "meta": "3,620 views · 84 likes",
+      "summary": "We're live here on X. We are live here on YouTube. We are extremely excited for today's episode. There was an aggressive amount of things that happened in the stock market today. This was maybe the busiest day of the year. I'm messing around a little bit, but we're still excited ",
+      "score": 0.4984,
+      "url": "https://www.youtube.com/watch?v=FuuT6UXAR_I"
+    },
+    {
+      "title": "Last Week of 2026: SPY, QQQ, NVDA, AAPL, AMZN, MSFT, GOOG, AMD Must Watch Levels",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-28",
+      "meta": "122 views · 9 likes",
+      "summary": "We're heading into the final trading week of 2026 and the market is approaching some major technical levels that could set the tone heading into the new year. Spy and QQQ are both showing signs of a strong recovery and this week all eyes are on whether buyers can break through ke",
+      "score": 0.4624,
+      "url": "https://www.youtube.com/watch?v=ApvfL2IqiVw"
+    },
+    {
+      "title": "US Daily Market Brief (12/24/26) - S&P 500 Highest Since Nov. 13; VIX 14.82",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-25",
+      "meta": "5 views",
+      "summary": "Thursday, December 24th, 2026. US stocks rose in a holiday shortened Christmas Eve session, led by megacap and communication services shares as China confirmed a six-month extension of its trade truce with the United States. The S&P 500 gained 52.49 points or 0.71% to 7,430.93. T",
+      "score": 0.3482,
+      "url": "https://www.youtube.com/watch?v=N5WNHBsnix0"
+    },
+    {
+      "title": "Stock Market Talk: Is the rally over? (Stock Center)",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-22",
+      "meta": "2,627 views · 90 likes",
+      "summary": "One. What is up, everybody? How are you all doing? We are back another day of Stock Center, another day of stocks and spaces. Some in and out being eaten here right in the intro. There we go. Shout out Brian Lund. We got a special guest on this one. We're also live on Tevis's cha",
+      "score": 0.4019,
+      "url": "https://www.youtube.com/watch?v=1-WO4esjp2k"
+    },
+    {
+      "title": "US Stock Market Dec 22 2026: Dow 49,799 Nears 50,000, S&P 500 +0.66% Fourth Gain",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-22",
+      "meta": "31 views",
+      "summary": "Four straight gains, the Dow within about 200 points of 50,000, and the Nasdaq back above 25,000. Welcome to Zimbucks United States stock market update for Tuesday, December 22nd, 2026. This report is built on Monday's official closes, Eastern time, cross-checked across live mark",
+      "score": 0.3481,
+      "url": "https://www.youtube.com/watch?v=2jjJIVRdL_w"
+    },
+    {
+      "title": "AI Breakthrough Could Change Everything for NVIDIA, AMD & Semiconductor Stocks",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-22",
+      "meta": "14,274 views · 67 likes",
+      "summary": "Matt Bryson. Uh Matt, good to see you. Uh where within the the chip complex, we mentioned the the semicon uh equipment makers, uh but maybe across sort of memory over to Nvidia and all the rest of it, where are the vulnerabilities? >> I I think, Mike, that it it's already underst",
+      "score": 0.2931,
+      "url": "https://www.youtube.com/watch?v=PVerhzmfj5Y"
+    },
+    {
+      "title": "UK will no longer have 'meaningful' stock market if exodus continues",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-22",
+      "meta": "5 pts",
+      "summary": "UK will no longer have 'meaningful' stock market if exodus continues",
+      "score": 0.1891,
+      "url": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers"
+    },
+    {
+      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
+      "source": "News",
+      "source_key": "news_rss",
+      "date": "2026-12-22",
+      "meta": "",
+      "summary": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
+      "score": 0.1873,
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFJTblJrU2Vwd0xCY2h1U3RoNkwzTlRBV3hkUlF3VnhMWU5udkoxckxNZER2T1ZiNms1RmhjUHphZllXMkZadjFVMDJqbnZtOTQzR0NwSDBRYmltc2FrVlhMdHY1ejA2UjUzcXNUVVFEZmROcVd2Qld1bUR6amhheXR2Q2luV0prcHA4eC1QS1ZUWFROdUxQTVVUeDM4bnJFR0Q5YTlDNEx2dExKX3ZmYVlvV0dEVzNfbG1ET3FubmVxcTFoMVFMVC00eDliX2ZvSWQtWmdqajJiZG9iLTBuTQ?oc=5"
+    }
+  ],
+  "markets": []
+}

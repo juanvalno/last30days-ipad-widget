@@ -1,0 +1,118 @@
+{
+  "slug": "indonesia",
+  "label": "Indonesia",
+  "topic": "Indonesia news politics economy IHSG rupiah",
+  "sort": "fresh",
+  "generated_at": "2026-12-29T15:08:00.715191Z",
+  "window_days": 14,
+  "active_sources": [
+    "Digg",
+    "News",
+    "YouTube"
+  ],
+  "source_status": {
+    "arxiv": "ok",
+    "digg": "ok",
+    "grounding": "unreachable",
+    "hackernews": "no-results",
+    "news_rss": "ok",
+    "podcasts": "error",
+    "polymarket": "unreachable",
+    "reddit": "unreachable",
+    "techmeme": "no-results",
+    "youtube": "ok"
+  },
+  "stories": [
+    {
+      "title": "Indonesia sets a 60% mining-benefits target. Who gets the bill?",
+      "source": "Digg",
+      "source_key": "digg",
+      "date": "2026-12-29",
+      "meta": "52 diggs",
+      "summary": "Indonesia’s new rule targets a 60% government share of certain mines’ economic benefits, counting existing tax and royalty payments toward that share. Mining shares fell Tuesday after the decision. The decree reportedly took immediate effect, but the government hasn’t named affec",
+      "score": 0.3753,
+      "url": "https://digg.com/world-business/0iewksyz"
+    },
+    {
+      "title": "The political economy of Indonesia’s double standards on Palestine",
+      "source": "News",
+      "source_key": "news_rss",
+      "date": "2026-12-29",
+      "meta": "",
+      "summary": "The political economy of Indonesia’s double standards on Palestine",
+      "score": 0.254,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRG9Cb3hYNWxNUE85VWF6NDQ0c2ZKMDdjS21QWTVZbUNyUWNmMXZZdS0yMkhMWk1ISENOUzlidzcxaC1CN1ROcHpjQWZfUkhDX2ZOb3JYY2d2amRXZTVmc3VIa0NWZEt0aGxEbnJTUXpxTmtKbllzOGNzbEdiVlJ1ODhUaWRXMTUzcVptMzlDMUlSalRnSk96Yy0zOG9GV09ZNERQcmtjNllhS1Nxd0HSAbMBQVVfeXFMTjllMjZWRnR6U2hudjMxZDhwRzh6TkVfNEdybnlBMFdvQ2VLdHhqQ0lpNlFlcXptQWJhRVRremdTcGZkMEFielVTa2ZWWFBJNkhIYndISGRESlNPaGdnTS1yLTNuaGtaakdoajk3bG03X1JPeTRMSUJaZEN6OWZnWTZJNUVxNl9BUHYtSjJlU0kxQkhfa0x2OEZ1OURQTkI1WEFNMEliR2dLeXEzdWlqY0hub1E?oc=5"
+    },
+    {
+      "title": "Rp1.500 TRILIUN MODAL ASING KABUR! PRABOWO MULAI WAS-WAS, IHSG MAKIN KERING?",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-28",
+      "meta": "284,770 views · 3,374 likes",
+      "summary": "Rp1.500 TRILIUN MODAL ASING KABUR! PRABOWO MULAI WAS-WAS, IHSG MAKIN KERING? Rp1.500 TRILIUN MODAL ASING KABUR! PRABOWO MULAI WAS-WAS, IHSG MAKIN KERING? Indonesia sedang menghadapi tantangan besar di tengah gelombang keluarnya modal asing dari pasar negara berkembang atau emergi",
+      "score": 0.4342,
+      "url": "https://www.youtube.com/watch?v=3fOskqo1izI"
+    },
+    {
+      "title": "IHSG Rontok Hampir 40%, Begini Prospek Pasar Saham Indonesia pada 2027",
+      "source": "News",
+      "source_key": "news_rss",
+      "date": "2026-12-26",
+      "meta": "",
+      "summary": "Kinerja Indeks Harga Saham Gabungan (IHSG) tertekan sepanjang 2026. Tercatat IHSG merosot hampir 40%. Berikut prospek IHSG dan sentimen pada 2027.",
+      "score": 0.215,
+      "url": "https://www.liputan6.com/bisnis/read/8360300/ihsg-rontok-hampir-40-begini-prospek-pasar-saham-indonesia-pada-2027"
+    },
+    {
+      "title": "Rupiah Lemah, Investor Asing kabur? Terjalnya jalan Menuju Pertumbuhan Ekonomi Indonesia",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-24",
+      "meta": "38,006 views · 101 likes",
+      "summary": "Rupiah Lemah, Investor Asing kabur? Terjalnya jalan Menuju Pertumbuhan Ekonomi Indonesia Kali ini hadir Podcast Linomics yang akan mengupas tuntas arah dan tantangan ekonomi Indonesia 2027 bersama ekonom sekaligus Advisor Pengembangan Bisnis Bursa Efek Indonesia (BEI), Poltak Hot",
+      "score": 0.3063,
+      "url": "https://www.youtube.com/watch?v=nG8tQbHKu6Y"
+    },
+    {
+      "title": "2027 Tahun Kebangkitan IHSG Atau Jebakan Baru Investor ? | Bersama Rivan Kurniawan",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-22",
+      "meta": "41,194 views · 157 likes",
+      "summary": "Good afternoon, all our friends at Panin Sekuritas. Wow, it's been a long time since we made a podcast, and as we approach 2027, we want to know, where is the stock market actually headed? Because the market has already corrected quite deeply. So, we're trying to figure things ou",
+      "score": 0.6134,
+      "url": "https://www.youtube.com/watch?v=Z71BX_qicYs"
+    },
+    {
+      "title": "MSCI, Dana Asing, dan Rupiah: Membongkar Masalah di Balik Anjloknya IHSG",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-22",
+      "meta": "225 views · 1 likes",
+      "summary": "MSCI, Dana Asing, dan Rupiah: Membongkar Masalah di Balik Anjloknya IHSG Pasar saham Indonesia sedang menghadapi tekanan besar. IHSG mengalami penurunan tajam, investor asing melakukan aksi jual, rupiah melemah, dan kepercayaan terhadap pasar modal Indonesia mulai menjadi pertany",
+      "score": 0.2755,
+      "url": "https://www.youtube.com/watch?v=1zTgH8o-spE"
+    },
+    {
+      "title": "2026: TAHUN TERGILA! PURBAYA DIPECAT, IHSG - 40%, RUPIAH 18.000, 2027 LEBIH PARAH?",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-18",
+      "meta": "217,094 views · 2,299 likes",
+      "summary": "2026: TAHUN TERGILA! PURBAYA DIPECAT, IHSG - 40%, RUPIAH 18.000, 2027 LEBIH PARAH? 2026: TAHUN TERGILA! PURBAYA DIPECAT, IHSG - 40%, RUPIAH 18.000, 2027 LEBIH PARAH? Tahun 2026 menjadi salah satu periode paling penuh gejolak dalam perjalanan ekonomi Indonesia. Berbagai tekanan da",
+      "score": 0.3557,
+      "url": "https://www.youtube.com/watch?v=PwPxtMC6YtI"
+    },
+    {
+      "title": "Indonesia hikes rates again as the rupiah hits a record low",
+      "source": "Digg",
+      "source_key": "digg",
+      "date": "2026-12-16",
+      "meta": "59 diggs",
+      "summary": "Bank Indonesia raised its policy rate by 25 basis points to 6.25% on December 16, its fifth increase of 2026. The rupiah was heading the other way, hitting a record low against the dollar around the decision.",
+      "score": 0.2463,
+      "url": "https://digg.com/world-business/ruom88eg"
+    }
+  ],
+  "markets": []
+}

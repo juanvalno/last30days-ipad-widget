@@ -1,0 +1,150 @@
+{
+  "slug": "agents",
+  "label": "Agents",
+  "topic": "AI coding agents Claude Code Codex Cursor MCP",
+  "sort": "fresh",
+  "generated_at": "2026-12-29T15:02:00.427800Z",
+  "window_days": 14,
+  "active_sources": [
+    "Digg",
+    "GitHub",
+    "HN",
+    "News",
+    "Techmeme",
+    "YouTube"
+  ],
+  "source_status": {
+    "arxiv": "ok",
+    "digg": "ok",
+    "github": "ok",
+    "grounding": "unreachable",
+    "hackernews": "ok",
+    "news_rss": "ok",
+    "podcasts": "ok",
+    "techmeme": "ok",
+    "youtube": "partial"
+  },
+  "stories": [
+    {
+      "title": "Add instructions for AI coding agents",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-29",
+      "meta": "",
+      "summary": "PR with no recorded merge. Adds an `AGENTS.md`, based on the one in chamilo-lms. Based on #9, as it describes the shared file added there: merge #9 first.\n\n- The generic rules are those of chamilo-lms, with the same numbers. Rules 5, 6, 13 and 14 are adapted: no AI product named,",
+      "score": 0.3625,
+      "url": "https://github.com/chamilo/chamilo-munin/pull/10"
+    },
+    {
+      "title": "PostPeer Announces Agent Skills 1.2.0 to Help AI Agents Publish and Manage Social Media",
+      "source": "News",
+      "source_key": "news_rss",
+      "date": "2026-12-29",
+      "meta": "",
+      "summary": "PostPeer Announces Agent Skills 1.2.0 to Help AI Agents Publish and Manage Social Media",
+      "score": 0.3051,
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdE9VclFGbWE3MzNKSUc5WE43NUJfSTFLLXdXbl9JaExfM0tVTDJISkR6NWlMRnhORGk1SlJOQzNDUmZzSGpyM0o2WGYyVG9JQXlUbjdtQ3JsMXh6SGM5NkdOaFFGdTVLSHlfZ0MtbFN5eFN3NDVCdlE2alVhS0doU0NDS2lNMVBpUHYybE9WOEJ2TXpxUUpFQkk4RkZyR01Ub3VHQ2RhSWcwendDOEpyLTlXcDcyS3Y5bFRrbWtsRF9IX3A3SkR5SkUxRmlTVFNyZlVtTHJpQklpTkVtTGhlTkRyVWw?oc=5"
+    },
+    {
+      "title": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-28",
+      "meta": "3 pts",
+      "summary": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
+      "score": 0.3523,
+      "url": "https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL"
+    },
+    {
+      "title": "10 Leading AI Coding Agents in 2027: Power Rankings",
+      "source": "News",
+      "source_key": "news_rss",
+      "date": "2026-12-28",
+      "meta": "",
+      "summary": "10 Leading AI Coding Agents in 2027: Power Rankings",
+      "score": 0.2719,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zQmQydkVrVDhoZUJkU1ZCcVdjZ09qZm1LY3hRdzcxT2szNU9ERGxDc2NjeEJseWx2amJ0djJBNHJ1TEMxR0pGMURscTBHclVMT016ODdjbE5jVDDSAWBBVV95cUxPYmhZSXhYYzJPZ2xWeWZMOGpWOW5XY1ZOWjQ0a1VKLU9rMFRCOFF6WUwwcXp0RU5tVHZZOC12NjU5WldaU0RuZjk1WXU0S3BUTE9rdmljWjRycHRGMU5WSEI?oc=5"
+    },
+    {
+      "title": "Add Plex AI to AI coding agents",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-27",
+      "meta": "",
+      "summary": "PR with no recorded merge. ## What tool are you dropping?\n\nI maintain [Plex AI](https://pnet.cloud/projects/plex-ai), an MIT-licensed harness that assigns coding work to specialist subagents inside the developer’s existing client. [Source and installation](https://github.com/pnet",
+      "score": 0.3474,
+      "url": "https://github.com/OSSDrop/OSSDrop/pull/282"
+    },
+    {
+      "title": "Users split AI tools by task and complain about Claude’s writing and agent token bloat",
+      "source": "Digg",
+      "source_key": "digg",
+      "date": "2026-12-26",
+      "meta": "5 diggs",
+      "summary": "These threads are sentiment rather than verified news: voidsnax says they use Claude for coding and Gemini for everything else, while disliking Claude’s writing. TheWallStLogic warns that preloading large skill collections can consume context before work begins.",
+      "score": 0.3908,
+      "url": "https://digg.com/ai/42b6sjr4"
+    },
+    {
+      "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-26",
+      "meta": "3 pts",
+      "summary": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+      "score": 0.313,
+      "url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/"
+    },
+    {
+      "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-25",
+      "meta": "8 pts",
+      "summary": "Show HN: Mobaide – Use coding agents on all your computers without SSH Mobaide is a free, open source app for running ai coding agents (Claude Code, Codex and six more) on your own computers from your phone or a desktop browser. I am good at building features and I am bad at tell",
+      "score": 0.3839,
+      "url": "https://github.com/syrax90/mobaide"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-25",
+      "meta": "4 pts · 1 cmt",
+      "summary": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "score": 0.346,
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "title": "Add TheGitAI to AI Agents & Autonomous Coding",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-25",
+      "meta": "1 stars",
+      "summary": "PR with no recorded merge. ## Summary\n\nAdds [TheGitAI](https://thegit.ai/) to the end of **AI Agents & Autonomous Coding**.\n\nMultimodal AI coding agent, as a CLI and a desktop app, with plan mode, parallel research, background jobs, memory, MCP, skills, git and pull requests, plu",
+      "score": 0.3454,
+      "url": "https://github.com/taskade/awesome-vibe-coding/pull/304"
+    },
+    {
+      "title": "This GitHub's #1 Trending Tool Just Replaced Every Claude Code Workflow",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-24",
+      "meta": "223,551 views · 3,870 likes",
+      "summary": "There's a repo on GitHub that got to number one on trending and it gained more than 300,000 stars. Not even big companies like Google, OpenAI, and Anthropic have a repo that's reached that number. It's called Everything Claude Code or ECC for short, and it's getting the hype beca",
+      "score": 0.5306,
+      "url": "https://www.youtube.com/watch?v=PBkk_NYlM38"
+    },
+    {
+      "title": "AUD-45: Add AGENTS.md with the repo's rules for AI coding agents",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-24",
+      "meta": "2 stars",
+      "summary": "PR merged 2026-12-25. _Requested by **David** · [project thread](https://claude.ai/code/project/chan_01GMUtnZHHL5JzY91r72R297?thread=cmsg_01GMUtnZHHL5JzY91r72R29719VD5hpk6K19eND1xVf1CD)_\n\n## What this does\n\nTask [AUD-45](https://davidjuarez.atlassian.net/browse/AUD-45) (AGENTS.md",
+      "score": 0.3548,
+      "url": "https://github.com/davidjuarezdev/Audyne/pull/22"
+    }
+  ],
+  "markets": []
+}

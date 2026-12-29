@@ -1,0 +1,150 @@
+{
+  "slug": "models",
+  "label": "Models",
+  "topic": "new AI model release GPT Claude Gemini Llama DeepSeek",
+  "sort": "fresh",
+  "generated_at": "2026-12-29T14:59:03.034195Z",
+  "window_days": 14,
+  "active_sources": [
+    "GitHub",
+    "HN",
+    "News",
+    "Techmeme",
+    "YouTube",
+    "arXiv"
+  ],
+  "source_status": {
+    "arxiv": "ok",
+    "digg": "no-results",
+    "github": "ok",
+    "grounding": "unreachable",
+    "hackernews": "ok",
+    "news_rss": "ok",
+    "podcasts": "no-results",
+    "techmeme": "ok",
+    "youtube": "ok"
+  },
+  "stories": [
+    {
+      "title": "2026 AI Race: Who Won, What Changed & What Comes Next? #ai",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-29",
+      "meta": "",
+      "summary": "2026 AI Race: Who Won, What Changed & What Comes Next? #ai In 2026, AI stopped being a browser chatbot and became the operating layer of modern software. Here is the complete, no-fluff year-in-review covering every major AI release, the cost crash, the coding revolution, benchmar",
+      "score": 0.3563,
+      "url": "https://www.youtube.com/watch?v=85j8tL-UlWM"
+    },
+    {
+      "title": "13 AI Models Battle in a 15-Round Tank War! (Grok, DeepSeek, Qwen, Kimi, GPT & More)",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-29",
+      "meta": "",
+      "summary": "13 AI Models Battle in a 15-Round Tank War! (Grok, DeepSeek, Qwen, Kimi, GPT & More) Episode 3 brings ALL 13 AI MODELS into one massive 15-Round Tank Championship with Destructible Walls, Plasma Lasers, Proximity Mines, Shrinking Zones, and Live Play-by-Play Commentary! 🤖💥 Compet",
+      "score": 0.3184,
+      "url": "https://www.youtube.com/watch?v=aIzTH3uLt6Q"
+    },
+    {
+      "title": "Ant Group Releases Ling-3.3-flash: A New Benchmark for Open-Source Multimodal AI Agents",
+      "source": "News",
+      "source_key": "news_rss",
+      "date": "2026-12-28",
+      "meta": "",
+      "summary": "Ant Group Releases Ling-3.3-flash: A New Benchmark for Open-Source Multimodal AI Agents",
+      "score": 0.2584,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTEo3SXRmZXFJN1BQZExPT0dUdUtqeFRDVTZFMnBPVFFqVE1lWWl3RXdJenhyT0xsT180T1ZjVzRnOFU4OWltYWRGQm9LN1RUSzdxb21pZVptMll2OS1abVQwMWwtbWQxTjdTN1UzSWsxRFpyc0Z0cmhUNnlzZHB2bDM1SVQxeXk2RG9Ic0Z1RW0tYXFBVE44SUhkV3p5RlF1SGRXMU9WcG1mNk1ReEpDSFVxNA?oc=5"
+    },
+    {
+      "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
+      "source": "HN",
+      "source_key": "hackernews",
+      "date": "2026-12-27",
+      "meta": "14 pts · 10 cmt",
+      "summary": "Ask HN: Do you have a favorite AI model for programming? Why? There are some folks who claim they only use whatever was released most recently, regardless of lab, though I don't fully understand why you'd want change your tools more often than you can get used to their quirks and",
+      "score": 0.379,
+      "url": "https://news.ycombinator.com/item?id=51072284"
+    },
+    {
+      "title": "Puter.js Free AI API — Claude Sonnet 4.5, GPT-4o, Gemini 2.0 & DeepSeek ($0, Zero API Keys)",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-27",
+      "meta": "188 views · 3 likes",
+      "summary": "Want to call Claude Sonnet 4.5, GPT-4o, Gemini 2.0 Flash, and DeepSeek inside your web apps or automations with zero API keys and zero credit card setup? Pooter JS unlocks over 500 frontier models for zero dollars. Start at pooter.dev. You need zero backend servers, zero billing ",
+      "score": 0.3532,
+      "url": "https://www.youtube.com/watch?v=qC8gKVdev5s"
+    },
+    {
+      "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+      "source": "Techmeme",
+      "source_key": "techmeme",
+      "date": "2026-12-27",
+      "meta": "",
+      "summary": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+      "score": 0.3314,
+      "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html"
+    },
+    {
+      "title": "Every Latest AI Model Explained: ChatGPT, Grok, Claude, Gemini, DeepSeek & More",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-27",
+      "meta": "1 views",
+      "summary": "Every Latest AI Model Explained: ChatGPT, Grok, Claude, Gemini, DeepSeek & More Welcome to Matao Technologies! In this video we explain every latest AI model people actually use — ChatGPT, Grok, Claude, Gemini, DeepSeek, Llama, Mistral, Perplexity, Copilot and Qwen. What each one",
+      "score": 0.2949,
+      "url": "https://www.youtube.com/watch?v=Ny3qPSgMscA"
+    },
+    {
+      "title": "Hangi Yapay Zekayı Nerede Kullanmalısın? ChatGPT vs Claude vs Gemini vs DeepSeek (2026)",
+      "source": "YouTube",
+      "source_key": "youtube",
+      "date": "2026-12-24",
+      "meta": "50 views · 1 likes",
+      "summary": "There are dozens of AI models on the market today, but which one should you use for which task to get the best results? Most people subscribe to a single model and expect it to do everything. However, according to real test data, the model that leads in coding is completely diffe",
+      "score": 0.4127,
+      "url": "https://www.youtube.com/watch?v=2UIBKIEtJYM"
+    },
+    {
+      "title": "Entering the Index: Do AI Benchmark Scores Respond to a Leading Leaderboard?",
+      "source": "arXiv",
+      "source_key": "arxiv",
+      "date": "2026-12-24",
+      "meta": "",
+      "summary": "AI developers compete on the benchmarks that third-party composite indices reward. Using an archive of the Artificial Analysis leaderboard, we recover the composition of its Intelligence Index day by day and study the ten benchmarks that entered it in four revisions in 2025-26. T",
+      "score": 0.3327,
+      "url": "https://arxiv.org/abs/2612.40417v1"
+    },
+    {
+      "title": "AI profile: recording a verified link between a quantized model release and its master",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-24",
+      "meta": "",
+      "summary": "Issue. Quantizing or converting a model changes the bytes of its weight files, so the hash of a release cannot show which model it was made from. SPDX can state the link with `descendantOf`. We would like to discuss how to record that the link was **checked**, and with what resul",
+      "score": 0.3324,
+      "url": "https://github.com/spdx/spdx-3-model/issues/1530"
+    },
+    {
+      "title": "(fix) storage: fix macOS overlap guard and default release AI model stranding",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-24",
+      "meta": "",
+      "summary": "PR with no recorded merge. - kept `/` separators when lowercasing paths in `normalize_fs_path` on macos so `path_is_inside_fs` catches self-overlapping storage moves and fixes the failing macos `settings::tests` unit tests\n- fixed `resolve_default_ai_location` in `sidecar.rs` so ",
+      "score": 0.3294,
+      "url": "https://github.com/AMVerge-team/AMVerge/pull/259"
+    },
+    {
+      "title": "feat(agents): ring one bell when a new AI model is released",
+      "source": "GitHub",
+      "source_key": "github",
+      "date": "2026-12-24",
+      "meta": "1 stars",
+      "summary": "PR merged 2026-12-24. ## Summary\n\nOwner ask: tell me when a new AI model comes out. Once a day the portal reads the model lists from Anthropic, OpenAI and Google, compares them with the ids it has already seen, and rings one bell for what is new and not used by any lane yet. Also",
+      "score": 0.2993,
+      "url": "https://github.com/wavespestcontrolfl/waves-customer-portal/pull/10946"
+    }
+  ],
+  "markets": []
+}
