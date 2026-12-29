@@ -2,14 +2,14 @@
 // These must be at the very top of the file. Do not edit.
 // icon-color: blue; icon-glyph: newspaper;
 
-// Replace YOUR_USERNAME with your GitHub username after deploying GitHub Pages:
-const BASE_URL = "https://juanvalno.github.io/last30days-ipad-widget";
+// Live raw GitHub URL (works immediately with zero GitHub Pages/Actions needed):
+const BASE_URL = "https://raw.githubusercontent.com/juanvalno/last30days-ipad-widget/gh-pages";
 
 // Leave the iPad widget Parameter BLANK for AI (default),
 // or set Parameter to any slug from topics.json (e.g. "tech" or "indonesia").
 const PARAM_SLUG = (args.widgetParameter || "ai").trim().toLowerCase() || "ai";
 const FEED_URL = `${BASE_URL}/feeds/${PARAM_SLUG}.json`;
-const WEB_URL = `${BASE_URL}/#${PARAM_SLUG}`;
+const WEB_URL = "https://github.com/juanvalno/last30days-ipad-widget";
 const CACHE_FILE = `last30days-cache-${PARAM_SLUG}.json`;
 
 async function loadFeed() {
