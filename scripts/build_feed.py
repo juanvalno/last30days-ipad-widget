@@ -445,6 +445,85 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 """
 
 
+def build_mix_feed(built_topics: list[dict]) -> dict:
+    """Create a mixed 'Top / Campuran' feed ranking the highest-scoring hot news across all topics."""
+    ai_boost = {"ai": 0.08, "models": 0.05, "agents": 0.05}
+    topic_cap = {"ai": 3, "models": 2, "agents": 2}
+    default_cap = 2
+
+    candidates: list[dict] = []
+    markets: list[dict] = []
+    seen_urls: set[str] = set()
+    seen_titles: set[str] = set()
+
+    for topic in built_topics:
+        slug = topic["slug"]
+        label = topic["label"]
+        for s in topic.get("stories") or []:
+            url = (s.get("url") or "").strip()
+            title_key = normalize_title(s.get("title") or "")
+            if not url or url in seen_urls or (title_key and title_key in seen_titles):
+                continue
+            seen_urls.add(url)
+            if title_key:
+                seen_titles.add(title_key)
+
+            raw_score = float(s.get("score") or 0.0)
+            mix_score = raw_score + ai_boost.get(slug, 0.0)
+            # Slight bonus for having real engagement metrics (pts/views/stars/diggs)
+            if s.get("meta"):
+                mix_score += 0.04
+
+            candidates.append(
+                {
+                    **s,
+                    "topic_slug": slug,
+                    "topic_label": label,
+                    "mix_score": round(mix_score, 4),
+                }
+            )
+
+        for m in topic.get("markets") or []:
+            m_url = (m.get("url") or "").strip()
+            if m_url and m_url not in seen_urls:
+                seen_urls.add(m_url)
+                markets.append({**m, "topic_label": label})
+
+    # Best score first, newest date breaks ties
+    candidates.sort(key=lambda s: (s["mix_score"], s.get("date") or ""), reverse=True)
+
+    # Pick diverse top stories while respecting per-topic caps (AI allowed up to 3)
+    picked: list[dict] = []
+    overflow: list[dict] = []
+    counts: dict[str, int] = {}
+    for c in candidates:
+        slug = c["topic_slug"]
+        cap = topic_cap.get(slug, default_cap)
+        if counts.get(slug, 0) < cap:
+            picked.append(c)
+            counts[slug] = counts.get(slug, 0) + 1
+        else:
+            overflow.append(c)
+        if len(picked) >= 12:
+            break
+
+    while len(picked) < 12 and overflow:
+        picked.append(overflow.pop(0))
+
+    return {
+        "slug": "top",
+        "label": "Top",
+        "topic": "Mixed Top Hot News (All Topics)",
+        "sort": "hot",
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "window_days": 30,
+        "active_sources": sorted({s["source"] for s in picked}),
+        "source_status": {},
+        "stories": picked,
+        "markets": markets[:5],
+    }
+
+
 def main() -> None:
     topics_cfg = json.loads(TOPICS_PATH.read_text(encoding="utf-8"))
     if not isinstance(topics_cfg, list) or not topics_cfg:
@@ -488,23 +567,30 @@ def main() -> None:
             encoding="utf-8",
         )
 
+    mix_feed = build_mix_feed(built_topics)
+    (FEEDS_DIR / "top.json").write_text(
+        json.dumps(mix_feed, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+
     (SITE_DIR / "ai-news.json").write_text(
         json.dumps(built_topics[0], indent=2, ensure_ascii=False),
         encoding="utf-8",
     )
 
+    all_topics = [mix_feed, *built_topics]
     combined = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "default_slug": built_topics[0]["slug"],
-        "available_slugs": [t["slug"] for t in built_topics],
-        "topics": built_topics,
+        "default_slug": "top",
+        "available_slugs": [t["slug"] for t in all_topics],
+        "topics": all_topics,
     }
     (SITE_DIR / "all-news.json").write_text(
         json.dumps(combined, indent=2, ensure_ascii=False),
         encoding="utf-8",
     )
     (SITE_DIR / "index.html").write_text(HTML_TEMPLATE, encoding="utf-8")
-    print(f"Built {len(built_topics)} topic feeds in {SITE_DIR}")
+    print(f"Built {len(built_topics)} topic feeds + mixed 'top' feed in {SITE_DIR}")
 
 
 if __name__ == "__main__":

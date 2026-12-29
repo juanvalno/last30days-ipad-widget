@@ -5,10 +5,12 @@
 // Live raw GitHub URL (works immediately with zero GitHub Pages/Actions needed):
 const BASE_URL = "https://raw.githubusercontent.com/juanvalno/last30days-ipad-widget/gh-pages";
 
-// Set widget Parameter on iPad (leave blank for AI):
-// ai, models, agents, stocks, crypto, tech, indonesia, design
-const VALID_SLUGS = ["ai", "models", "agents", "stocks", "crypto", "tech", "indonesia", "design"];
-const PARAM_SLUG = (args.widgetParameter || "ai").trim().toLowerCase() || "ai";
+// Set widget Parameter on iPad:
+// Leave BLANK for "top" (best-scoring mixed hot news across all topics, AI prioritized!)
+// Or pick one topic: ai, models, agents, stocks, crypto, tech, indonesia, design
+const VALID_SLUGS = ["top", "ai", "models", "agents", "stocks", "crypto", "tech", "indonesia", "design"];
+const RAW_PARAM = (args.widgetParameter || "top").trim().toLowerCase() || "top";
+const PARAM_SLUG = (RAW_PARAM === "mix" || RAW_PARAM === "all") ? "top" : RAW_PARAM;
 const FEED_URL = `${BASE_URL}/feeds/${PARAM_SLUG}.json`;
 const WEB_URL = "https://github.com/juanvalno/last30days-ipad-widget";
 const CACHE_FILE = `last30days-cache-${PARAM_SLUG}.json`;
@@ -56,7 +58,9 @@ function buildWidget(result, family) {
 
   header.addSpacer();
 
-  const badge = header.addText(result.offline ? "Cached" : `${modeTag} · ${result.data.window_days || 30}d`);
+  const badge = header.addText(
+    result.offline ? "Cached" : (PARAM_SLUG === "top" ? "Top Mix" : `${modeTag} · ${result.data.window_days || 30}d`)
+  );
   badge.font = Font.semiboldSystemFont(11);
   badge.textColor = accent;
 
@@ -87,8 +91,12 @@ function buildWidget(result, family) {
 
     row.addSpacer(2);
 
-    const metaText = [s.source, s.date, s.meta].filter(Boolean).join(" · ");
-    const meta = row.addText(metaText);
+    const metaParts = [];
+    if (PARAM_SLUG === "top" && s.topic_label) metaParts.push(s.topic_label);
+    if (s.source) metaParts.push(s.source);
+    if (s.date) metaParts.push(s.date);
+    if (s.meta) metaParts.push(s.meta);
+    const meta = row.addText(metaParts.join(" · "));
     meta.font = Font.systemFont(10);
     meta.textColor = muted;
     meta.lineLimit = 1;
