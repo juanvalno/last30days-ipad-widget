@@ -1,0 +1,88 @@
+[
+  {
+    "slug": "ai",
+    "label": "AI",
+    "topic": "AI news models agents",
+    "plan": {
+      "intent": "breaking_news",
+      "freshness_mode": "strict_recent",
+      "cluster_mode": "story",
+      "polymarket_hints": {
+        "kind": "other",
+        "aliases": ["AI", "OpenAI", "Anthropic", "Google Gemini", "Claude"]
+      },
+      "subqueries": [
+        {
+          "label": "primary",
+          "search_query": "AI LLM model release",
+          "ranking_query": "What major AI model releases, breakthroughs, and announcements happened in the last 30 days?",
+          "sources": ["hackernews", "polymarket", "github", "youtube", "digg", "techmeme", "arxiv", "news_rss", "reddit"],
+          "weight": 1.0
+        },
+        {
+          "label": "agents",
+          "search_query": "AI coding agent Claude Codex Gemini",
+          "ranking_query": "What are the biggest AI coding agent launches, updates, and discussions in the last 30 days?",
+          "sources": ["hackernews", "github", "youtube", "digg", "techmeme", "polymarket"],
+          "weight": 0.9
+        },
+        {
+          "label": "frontier_labs",
+          "search_query": "OpenAI Anthropic Google DeepMind",
+          "ranking_query": "What major news involved OpenAI, Anthropic, Google DeepMind, or Meta AI in the last 30 days?",
+          "sources": ["hackernews", "youtube", "digg", "techmeme", "news_rss", "polymarket"],
+          "weight": 0.8
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tech",
+    "label": "Tech",
+    "topic": "software engineering startups tech news",
+    "plan": {
+      "intent": "breaking_news",
+      "freshness_mode": "strict_recent",
+      "cluster_mode": "story",
+      "subqueries": [
+        {
+          "label": "primary",
+          "search_query": "software engineering developer tools release",
+          "ranking_query": "What notable developer tools, frameworks, and tech industry news happened in the last 30 days?",
+          "sources": ["hackernews", "github", "youtube", "digg", "techmeme", "news_rss", "reddit"],
+          "weight": 1.0
+        },
+        {
+          "label": "startups",
+          "search_query": "tech startup acquisition funding product",
+          "ranking_query": "What major tech startup or product news trended in the last 30 days?",
+          "sources": ["hackernews", "digg", "techmeme", "news_rss", "polymarket"],
+          "weight": 0.7
+        }
+      ]
+    }
+  },
+  {
+    "slug": "indonesia",
+    "label": "Indonesia",
+    "topic": "Indonesia news politics economy",
+    "plan": {
+      "intent": "breaking_news",
+      "freshness_mode": "strict_recent",
+      "cluster_mode": "story",
+      "polymarket_hints": {
+        "kind": "other",
+        "aliases": ["Indonesia", "Prabowo Subianto", "Jakarta"]
+      },
+      "subqueries": [
+        {
+          "label": "primary",
+          "search_query": "Indonesia news politics economy",
+          "ranking_query": "What major political, economic, or national news happened in Indonesia in the last 30 days?",
+          "sources": ["news_rss", "digg", "youtube", "hackernews", "polymarket", "reddit"],
+          "weight": 1.0
+        }
+      ]
+    }
+  }
+]

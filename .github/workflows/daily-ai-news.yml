@@ -1,0 +1,82 @@
+name: Daily News (last30days)
+
+on:
+  schedule:
+    # 06:00 Asia/Jakarta (WIB, UTC+7) = 23:00 UTC every day
+    - cron: '0 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout widget repo
+        uses: actions/checkout@v4
+
+      - name: Checkout mvanhorn/last30days-skill
+        uses: actions/checkout@v4
+        with:
+          repository: mvanhorn/last30days-skill
+          path: .last30days-src
+          ref: main
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up Node.js 22 (for free printing-press CLIs)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Set up Go (required to install free printing-press CLIs)
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.23'
+
+      - name: Install free last30days CLIs (no cookies, no paid keys)
+        env:
+          FROM_BROWSER: 'off'
+          LAST30DAYS_NO_STAR_PROMPT: '1'
+        run: |
+          python3 -m pip install --upgrade pip yt-dlp
+          python3 .last30days-src/skills/last30days/scripts/last30days.py setup || true
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+
+      - name: Run last30days & build multi-topic feed
+        env:
+          LAST30DAYS_NO_STAR_PROMPT: '1'
+          FROM_BROWSER: 'off'
+          # Optional: add these under Repo Settings -> Secrets and variables -> Actions
+          # SCRAPECREATORS_API_KEY unlocks Reddit (reliable), TikTok, Instagram, Threads, Pinterest
+          SCRAPECREATORS_API_KEY: ${{ secrets.SCRAPECREATORS_API_KEY }}
+          # Add one of these for X / Twitter:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+        run: python3 scripts/build_feed.py
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
